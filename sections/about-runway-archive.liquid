@@ -1,0 +1,187 @@
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+<section class="about-archive-section section-{{ section.id }}-padding" id="AboutArchive-{{ section.id }}">
+  <div class="page-width">
+    <div class="about-archive-header">
+      <div class="about-archive-header-left">
+        <span class="about-archive-eyebrow">{{ section.settings.eyebrow | escape }}</span>
+        <h2 class="about-archive-title">{{ section.settings.title | escape }}</h2>
+      </div>
+      <div class="about-archive-header-right">
+        <p class="about-archive-lead">{{ section.settings.lead_text }}</p>
+      </div>
+    </div>
+
+    <div class="about-archive-grid">
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign col_img = block.settings.image
+        -%}
+        <div class="about-archive-card about-archive-card--{{ block.settings.card_size }}" {{ block.shopify_attributes }}>
+          <div class="about-archive-media">
+            {%- if col_img != blank -%}
+              {{
+                col_img
+                | image_url: width: 1400
+                | image_tag:
+                  loading: 'lazy',
+                  class: 'about-archive-img'
+              }}
+            {%- else -%}
+              {%- case forloop.index -%}
+                {%- when 1 -%}
+                  <img src="{{ 'hero-editorial-duet.jpg' | asset_url }}" alt="Editorial Archive 01" class="about-archive-img" loading="lazy">
+                {%- when 2 -%}
+                  <img src="{{ 'billyunayr-hoodie-split.jpg' | asset_url }}" alt="Editorial Archive 02" class="about-archive-img" loading="lazy">
+                {%- else -%}
+                  <img src="{{ 'billyunayr-bag-split.jpg' | asset_url }}" alt="Editorial Archive 03" class="about-archive-img" loading="lazy">
+              {%- endcase -%}
+            {%- endif -%}
+            <div class="about-archive-overlay"></div>
+          </div>
+          <div class="about-archive-caption">
+            <span class="about-archive-tag">{{ block.settings.tag | escape }}</span>
+            <h3 class="about-archive-name">{{ block.settings.title | escape }}</h3>
+            <p class="about-archive-sub">{{ block.settings.subtitle | escape }}</p>
+          </div>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "About Runway Archive",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow Text",
+      "default": "ARCHIVAL GALLERY"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "VISUAL CHRONICLES"
+    },
+    {
+      "type": "textarea",
+      "id": "lead_text",
+      "label": "Lead Paragraph",
+      "default": "A retrospective look into our runway silhouettes, materiality studies, and atmospheric atelier moments."
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 40,
+      "max": 140,
+      "step": 10,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 100
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 40,
+      "max": 140,
+      "step": 10,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 100
+    }
+  ],
+  "blocks": [
+    {
+      "type": "lookbook_item",
+      "name": "Archive Look",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "select",
+          "id": "card_size",
+          "label": "Card Size / Aspect",
+          "options": [
+            { "value": "tall", "label": "Tall Portrait" },
+            { "value": "standard", "label": "Standard Editorial" },
+            { "value": "wide", "label": "Wide Landscape" }
+          ],
+          "default": "tall"
+        },
+        {
+          "type": "text",
+          "id": "tag",
+          "label": "Tag",
+          "default": "LOOKBOOK // 01"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "SERIES 01 // TEXTILE STUDY"
+        },
+        {
+          "type": "text",
+          "id": "subtitle",
+          "label": "Subtitle",
+          "default": "Structured Velour & Minimalist Tailoring"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "About Runway Archive",
+      "blocks": [
+        {
+          "type": "lookbook_item",
+          "settings": {
+            "card_size": "tall",
+            "tag": "SERIES 01 // LOOK 04",
+            "title": "THE ICONIC VELOUR DRAPE",
+            "subtitle": "Sculpted drop-shoulder silhouette"
+          }
+        },
+        {
+          "type": "lookbook_item",
+          "settings": {
+            "card_size": "standard",
+            "tag": "DETAILS // 02",
+            "title": "PROPORTIONAL CARGO CUT",
+            "subtitle": "Tailored utilitarian movement"
+          }
+        },
+        {
+          "type": "lookbook_item",
+          "settings": {
+            "card_size": "tall",
+            "tag": "ARCHIVE // 03",
+            "title": "MONOLITHIC ACCESSORIES",
+            "subtitle": "Tactile military canvas & brass hardware"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

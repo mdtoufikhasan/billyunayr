@@ -1,0 +1,94 @@
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+<section class="about-quote-section section-{{ section.id }}-padding" id="AboutQuote-{{ section.id }}">
+  <div class="about-quote-bg-watermark" aria-hidden="true">
+    {{ section.settings.watermark | default: 'B I L L Y U N A Y R' }}
+  </div>
+  <div class="page-width">
+    <div class="about-quote-container text-center">
+      <div class="about-quote-icon">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M3 21c3 0 7-1 7-8V5c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v6c0 1.1.9 2 2 2h2c0 4-2 6-5 6v2zm14 0c3 0 7-1 7-8V5c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v6c0 1.1.9 2 2 2h2c0 4-2 6-5 6v2z"/>
+        </svg>
+      </div>
+      <blockquote class="about-quote-text">
+        "{{ section.settings.quote_text }}"
+      </blockquote>
+      <div class="about-quote-author">
+        <span class="about-author-name">{{ section.settings.author_name | escape }}</span>
+        <span class="about-author-role">{{ section.settings.author_role | escape }}</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "About Atelier Quote",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "quote_text",
+      "label": "Statement Quote",
+      "default": "We do not design for passing seasons or fleeting algorithms. We build architectural wardrobe relics engineered to stand with unwavering presence."
+    },
+    {
+      "type": "text",
+      "id": "author_name",
+      "label": "Author / Maison Lead",
+      "default": "THE BILLYUNAYR ATELIER"
+    },
+    {
+      "type": "text",
+      "id": "author_role",
+      "label": "Role / Title",
+      "default": "CREATIVE DIRECTION & ARCHIVAL DESIGN"
+    },
+    {
+      "type": "text",
+      "id": "watermark",
+      "label": "Watermark Background Text",
+      "default": "BILLYUNAYR"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 60,
+      "max": 160,
+      "step": 10,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 120
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 60,
+      "max": 160,
+      "step": 10,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 120
+    }
+  ],
+  "presets": [
+    {
+      "name": "About Atelier Quote"
+    }
+  ]
+}
+{% endschema %}

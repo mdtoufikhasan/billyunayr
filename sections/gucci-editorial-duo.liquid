@@ -1,0 +1,200 @@
+{%- liquid
+  assign bag_img = section.settings.card_1_image
+  assign hoodie_img = section.settings.card_2_image
+
+  assign bag_collection = section.settings.card_1_collection
+  assign bag_url = section.settings.card_1_link
+  if bag_url == blank and bag_collection != blank
+    assign bag_url = bag_collection.url
+  endif
+  if bag_url == blank
+    assign bag_url = '/collections/bags'
+  endif
+
+  assign hoodie_collection = section.settings.card_2_collection
+  assign hoodie_url = section.settings.card_2_link
+  if hoodie_url == blank and hoodie_collection != blank
+    assign hoodie_url = hoodie_collection.url
+  endif
+  if hoodie_url == blank
+    assign hoodie_url = '/collections/hoodies'
+  endif
+-%}
+
+<div class="gucci-split-hero-section" id="GucciDuo-{{ section.id }}">
+  <div class="gucci-split-hero-container">
+    
+    {%- comment -%} Left Split: Bag Collection {%- endcomment -%}
+    <a href="{{ bag_url }}" class="gucci-split-panel gucci-split-panel--bags">
+      <div class="gucci-split-media">
+        {%- if bag_img != blank -%}
+          {{
+            bag_img
+            | image_url: width: 2400
+            | image_tag:
+              loading: 'lazy',
+              widths: '750, 1100, 1500, 1920, 2400',
+              class: 'gucci-split-img',
+              alt: section.settings.card_1_title | default: 'Bags Collection'
+          }}
+        {%- else -%}
+          <img
+            src="{{ 'billyunayr-bag-split.jpg' | asset_url }}"
+            alt="{{ section.settings.card_1_title | default: 'Bags Collection' }}"
+            class="gucci-split-img"
+            loading="lazy"
+            width="1200"
+            height="1800"
+          >
+        {%- endif -%}
+        <div class="gucci-split-overlay"></div>
+      </div>
+
+      <div class="gucci-split-content">
+        {%- if section.settings.card_1_eyebrow != blank -%}
+          <span class="gucci-split-eyebrow">{{ section.settings.card_1_eyebrow }}</span>
+        {%- endif -%}
+        {%- assign bag_title = section.settings.card_1_title | default: 'BAGS COLLECTION' -%}
+        <h2 class="gucci-split-title">
+          {{ bag_title | replace: 'BAGS COLLECTION', 'BAGS<br>COLLECTION' }}
+        </h2>
+        {%- if section.settings.card_1_btn != blank -%}
+          <span class="gucci-split-btn">{{ section.settings.card_1_btn }}</span>
+        {%- endif -%}
+      </div>
+    </a>
+
+    {%- comment -%} Right Split: Hoodies Collection {%- endcomment -%}
+    <a href="{{ hoodie_url }}" class="gucci-split-panel gucci-split-panel--hoodies">
+      <div class="gucci-split-media">
+        {%- if hoodie_img != blank -%}
+          {{
+            hoodie_img
+            | image_url: width: 2400
+            | image_tag:
+              loading: 'lazy',
+              widths: '750, 1100, 1500, 1920, 2400',
+              class: 'gucci-split-img',
+              alt: section.settings.card_2_title | default: 'Hoodies Collection'
+          }}
+        {%- else -%}
+          <img
+            src="{{ 'billyunayr-hoodie-split.jpg' | asset_url }}"
+            alt="{{ section.settings.card_2_title | default: 'Hoodies Collection' }}"
+            class="gucci-split-img"
+            loading="lazy"
+            width="1200"
+            height="1800"
+          >
+        {%- endif -%}
+        <div class="gucci-split-overlay"></div>
+      </div>
+
+      <div class="gucci-split-content">
+        {%- if section.settings.card_2_eyebrow != blank -%}
+          <span class="gucci-split-eyebrow">{{ section.settings.card_2_eyebrow }}</span>
+        {%- endif -%}
+        {%- assign hoodie_title = section.settings.card_2_title | default: 'HOODIES COLLECTION' -%}
+        <h2 class="gucci-split-title">
+          {{ hoodie_title | replace: 'HOODIES COLLECTION', 'HOODIES<br>COLLECTION' }}
+        </h2>
+        {%- if section.settings.card_2_btn != blank -%}
+          <span class="gucci-split-btn">{{ section.settings.card_2_btn }}</span>
+        {%- endif -%}
+      </div>
+    </a>
+
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Gucci 100vh Split Duo",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": "Left Split (Bags Collection)"
+    },
+    {
+      "type": "collection",
+      "id": "card_1_collection",
+      "label": "Bags Collection"
+    },
+    {
+      "type": "url",
+      "id": "card_1_link",
+      "label": "Custom Bag Link (override)"
+    },
+    {
+      "type": "image_picker",
+      "id": "card_1_image",
+      "label": "Left image (Bags)"
+    },
+    {
+      "type": "text",
+      "id": "card_1_eyebrow",
+      "default": "SIGNATURE ACCESSORIES",
+      "label": "Left Eyebrow"
+    },
+    {
+      "type": "text",
+      "id": "card_1_title",
+      "default": "BAGS COLLECTION",
+      "label": "Left Title"
+    },
+    {
+      "type": "text",
+      "id": "card_1_btn",
+      "default": "DISCOVER BAGS",
+      "label": "Left Button text"
+    },
+    {
+      "type": "header",
+      "content": "Right Split (Hoodies Collection)"
+    },
+    {
+      "type": "collection",
+      "id": "card_2_collection",
+      "label": "Hoodies Collection"
+    },
+    {
+      "type": "url",
+      "id": "card_2_link",
+      "label": "Custom Hoodie Link (override)"
+    },
+    {
+      "type": "image_picker",
+      "id": "card_2_image",
+      "label": "Right image (Hoodies)"
+    },
+    {
+      "type": "text",
+      "id": "card_2_eyebrow",
+      "default": "ICONIC STREETWEAR",
+      "label": "Right Eyebrow"
+    },
+    {
+      "type": "text",
+      "id": "card_2_title",
+      "default": "HOODIES COLLECTION",
+      "label": "Right Title"
+    },
+    {
+      "type": "text",
+      "id": "card_2_btn",
+      "default": "EXPLORE HOODIES",
+      "label": "Right Button text"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Gucci 100vh Split Duo"
+    }
+  ]
+}
+{% endschema %}

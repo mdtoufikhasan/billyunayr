@@ -1,0 +1,177 @@
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+<div class="gucci-spotlight-wrapper section-{{ section.id }}-padding">
+  <div class="gucci-spotlight-inner">
+    {%- if section.settings.title != blank -%}
+      <div class="gucci-spotlight-header">
+        <h2 class="gucci-spotlight-title">
+          {{ section.settings.title }}
+        </h2>
+        {%- if section.settings.subtitle != blank -%}
+          <p class="gucci-spotlight-subtitle">{{ section.settings.subtitle }}</p>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+
+    <div class="gucci-spotlight-grid">
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign item_collection = block.settings.collection
+          assign item_url = block.settings.url | default: item_collection.url | default: routes.all_products_collection_url
+          assign item_title = block.settings.title | default: item_collection.title
+          assign item_image = block.settings.image | default: item_collection.featured_image | default: item_collection.products.first.featured_image
+          
+          if item_image == blank and forloop.index == 1
+            assign item_image = images['billyunayr-affirm-velour.png'] | default: collections.all.products[0].featured_image
+            assign item_title = item_title | default: "Velour Collection"
+          elsif item_image == blank and forloop.index == 2
+            assign item_image = images['billyunayr-gallery-7.png'] | default: collections.all.products[1].featured_image
+            assign item_title = item_title | default: "Heavy Fleece Hoodies"
+          elsif item_image == blank and forloop.index == 3
+            assign item_image = images['billyunayr-gallery-15.png'] | default: collections.all.products[2].featured_image
+            assign item_title = item_title | default: "The Capsule Drop"
+          elsif item_image == blank and forloop.index == 4
+            assign item_image = images['billyunayr-gallery-21.png'] | default: collections.all.products[3].featured_image
+            assign item_title = item_title | default: "Pants & Bottoms"
+          endif
+        -%}
+
+        <a href="{{ item_url }}" class="gucci-spotlight-card" {{ block.shopify_attributes }}>
+          <div class="gucci-spotlight-media">
+            {%- if item_image != blank -%}
+              {{
+                item_image
+                | image_url: width: 800
+                | image_tag:
+                  loading: 'lazy',
+                  widths: '240, 360, 480, 600, 800',
+                  class: 'gucci-spotlight-img',
+                  alt: item_title
+              }}
+            {%- else -%}
+              {{ 'product-apparel-' | append: forloop.index | placeholder_svg_tag: 'placeholder-svg gucci-spotlight-img' }}
+            {%- endif -%}
+          </div>
+          {%- if item_title != blank -%}
+            <span class="gucci-spotlight-label">{{ item_title }}</span>
+          {%- endif -%}
+        </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Gucci Category Spotlight",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "title",
+      "default": "Shop By Category",
+      "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 80
+    }
+  ],
+  "blocks": [
+    {
+      "type": "category_item",
+      "name": "Category Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Category Title"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Category Image"
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "Collection"
+        },
+        {
+          "type": "url",
+          "id": "url",
+          "label": "Custom Link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Gucci Category Spotlight",
+      "blocks": [
+        {
+          "type": "category_item",
+          "settings": {
+            "title": "Velour Collection"
+          }
+        },
+        {
+          "type": "category_item",
+          "settings": {
+            "title": "Heavy Fleece Hoodies"
+          }
+        },
+        {
+          "type": "category_item",
+          "settings": {
+            "title": "The Capsule Drop"
+          }
+        },
+        {
+          "type": "category_item",
+          "settings": {
+            "title": "Pants & Bottoms"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

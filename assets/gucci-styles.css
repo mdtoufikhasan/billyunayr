@@ -1,0 +1,4451 @@
+.gucci-header-content {
+  max-width: 1320px !important;
+  width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-left: 20px !important;
+  padding-right: 20px !important;
+  min-height: 72px !important;
+  display: grid !important;
+  grid-template-columns: 1fr auto 1fr !important;
+  align-items: center !important;
+  box-sizing: border-box !important;
+}
+
+.gucci-header-left {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  grid-column: 1 !important;
+}
+
+.gucci-header-center {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  grid-column: 2 !important;
+}
+
+/* Mobile Header (Gucci Exact Layout: Logo on left, 4 icons on right) */
+@media (max-width: 1024px) {
+  .gucci-header-content {
+    min-height: 56px !important;
+    height: 56px !important;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    grid-template-columns: none !important;
+  }
+
+  .gucci-header-left {
+    display: none !important;
+  }
+
+  .gucci-header-center {
+    flex: 1 !important;
+    justify-content: flex-start !important;
+    text-align: left !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    grid-column: auto !important;
+  }
+
+  .gucci-header-center a {
+    padding-left: 0 !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    justify-content: flex-start !important;
+  }
+
+  .gucci-header-center span {
+    font-size: 19px !important;
+    letter-spacing: 0.25em !important;
+    margin-right: 0 !important;
+    text-align: left !important;
+  }
+
+  .gucci-nav-actions {
+    flex: 0 0 auto !important;
+    gap: 16px !important;
+    justify-content: flex-end !important;
+    grid-column: auto !important;
+  }
+
+  .gucci-menu-btn {
+    margin-left: 0 !important;
+    gap: 6px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+  }
+
+  .gucci-menu-text {
+    display: inline-block !important;
+    font-size: 11px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.18em !important;
+  }
+}
+
+.gucci-nav-actions {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 20px !important;
+  grid-column: 3 !important;
+}
+
+.gucci-nav-actions shopify-store {
+  display: none !important;
+}
+
+.gucci-icon-box {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 24px !important;
+  height: 24px !important;
+  min-width: 24px !important;
+  max-width: 24px !important;
+  min-height: 24px !important;
+  max-height: 24px !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+  cursor: pointer !important;
+  color: inherit !important;
+}
+
+.gucci-nav-actions svg {
+  width: 18px !important;
+  height: 18px !important;
+  min-width: 18px !important;
+  max-width: 18px !important;
+  min-height: 18px !important;
+  max-height: 18px !important;
+  display: block !important;
+}
+
+shopify-account {
+  width: 24px !important;
+  height: 24px !important;
+  min-width: 24px !important;
+  max-width: 24px !important;
+  min-height: 24px !important;
+  max-height: 24px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  overflow: visible !important;
+}
+
+.gucci-menu-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin-left: 8px !important;
+  padding: 0 !important;
+  cursor: pointer !important;
+  background: transparent !important;
+  border: none !important;
+  color: inherit !important;
+}
+
+.gucci-menu-btn svg {
+  width: 20px !important;
+  height: 20px !important;
+}
+
+/* Gucci Contact & Menu Drawer exact layout */
+dialog#contact-drawer,
+dialog#mobile-nav-drawer {
+  background-color: #ffffff !important;
+  color: #111111 !important;
+  width: 100vw !important;
+  max-width: 440px !important;
+  border-left: 1px solid rgba(0, 0, 0, 0.08) !important;
+  box-shadow: -10px 0 40px rgba(0, 0, 0, 0.15) !important;
+  padding: 0 !important;
+}
+
+dialog#contact-drawer::backdrop,
+dialog#mobile-nav-drawer::backdrop {
+  background: rgba(0, 0, 0, 0.6) !important;
+  backdrop-filter: blur(4px) !important;
+}
+
+.contact-drawer-header {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 36px 40px 20px 40px !important;
+  position: relative !important;
+}
+
+.contact-drawer-heading {
+  font-family: inherit !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase !important;
+  color: #111111 !important;
+  margin: 0 !important;
+}
+
+.contact-drawer-close {
+  position: absolute !important;
+  top: 28px !important;
+  right: 32px !important;
+  width: 36px !important;
+  height: 36px !important;
+  border-radius: 50% !important;
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  border: none !important;
+  transition: opacity 0.2s ease !important;
+}
+
+.contact-drawer-close:hover {
+  opacity: 0.75 !important;
+}
+
+.contact-drawer-close svg {
+  width: 14px !important;
+  height: 14px !important;
+  stroke: #ffffff !important;
+}
+
+/* Menu Drawer Specific Styling */
+.menu-drawer-body {
+  padding: 6px 40px 40px 40px !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.menu-drawer-item {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 15px 0 !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08) !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.16em !important;
+  text-transform: uppercase !important;
+  color: #111111 !important;
+  text-decoration: none !important;
+  transition: opacity 0.2s ease !important;
+}
+
+.menu-drawer-item:hover {
+  opacity: 0.6 !important;
+}
+
+.menu-drawer-accordion {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08) !important;
+}
+
+.menu-drawer-summary {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 15px 0 !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.16em !important;
+  text-transform: uppercase !important;
+  color: #111111 !important;
+  cursor: pointer !important;
+  list-style: none !important;
+  user-select: none !important;
+  transition: opacity 0.2s ease !important;
+}
+
+.menu-drawer-summary::-webkit-details-marker {
+  display: none !important;
+}
+
+.menu-drawer-summary:hover {
+  opacity: 0.6 !important;
+}
+
+.menu-sub-links {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 10px !important;
+  padding: 6px 0 16px 14px !important;
+}
+
+.menu-sub-link {
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  color: #555555 !important;
+  text-decoration: none !important;
+  transition: color 0.2s ease !important;
+  display: block !important;
+}
+
+.menu-sub-link:hover {
+  color: #000000 !important;
+}
+
+.menu-sub-link.menu-sub-highlight {
+  color: #111111 !important;
+  font-weight: 500 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 4px !important;
+}
+
+.menu-drawer-footer {
+  margin-top: 24px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+}
+
+.menu-footer-link {
+  font-size: 11px !important;
+  letter-spacing: 0.15em !important;
+  text-transform: uppercase !important;
+  color: #888888 !important;
+  text-decoration: none !important;
+  transition: color 0.2s ease !important;
+}
+
+.menu-footer-link:hover {
+  color: #111111 !important;
+}
+
+.contact-drawer-body {
+  padding: 10px 40px 40px 40px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 24px !important;
+}
+
+.contact-item {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 6px !important;
+  padding-bottom: 20px !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08) !important;
+}
+
+.contact-label {
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.15em !important;
+  text-transform: uppercase !important;
+  color: #767676 !important;
+}
+
+.contact-link {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  color: #111111 !important;
+  text-decoration: none !important;
+  transition: opacity 0.2s ease !important;
+}
+
+.contact-link:hover {
+  opacity: 0.7 !important;
+}
+
+.contact-val {
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  color: #111111 !important;
+  margin: 0 !important;
+}
+
+/* Gucci Full-Screen Search Flyout (gucci.com/us/en/?s-flyout=open) */
+dialog#predictive-search {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  max-width: 100vw !important;
+  max-height: 100vh !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  background: #ffffff !important;
+  color: #111111 !important;
+  overflow-y: auto !important;
+  z-index: 99999 !important;
+  box-shadow: none !important;
+}
+
+dialog#predictive-search::backdrop {
+  background: #ffffff !important;
+}
+
+dialog#predictive-search [data-dialog-body] {
+  min-height: 100vh !important;
+  height: auto !important;
+  max-height: none !important;
+  width: 100% !important;
+  background: #ffffff !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.gucci-search-wrapper {
+  width: 100% !important;
+  min-height: 100vh !important;
+  background: #ffffff !important;
+  color: #111111 !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.gucci-search-topbar {
+  width: 100% !important;
+  max-width: 1312px !important;
+  margin: 0 auto !important;
+  padding: 24px 32px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  position: relative !important;
+  box-sizing: border-box !important;
+}
+
+.gucci-search-logo {
+  position: absolute !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  text-decoration: none !important;
+  color: #111111 !important;
+}
+
+.gucci-search-logo span {
+  font-size: 24px !important;
+  letter-spacing: 0.35em !important;
+  text-transform: uppercase !important;
+  font-weight: 300 !important;
+  color: #111111 !important;
+}
+
+.gucci-search-close-btn {
+  margin-left: auto !important;
+  background: transparent !important;
+  border: none !important;
+  font-size: 11px !important;
+  letter-spacing: 0.15em !important;
+  text-transform: uppercase !important;
+  font-weight: 400 !important;
+  color: #111111 !important;
+  cursor: pointer !important;
+  padding: 6px 0 !important;
+  transition: opacity 0.2s ease !important;
+}
+
+.gucci-search-close-btn:hover {
+  opacity: 0.6 !important;
+}
+
+.gucci-search-content-grid {
+  width: 100% !important;
+  max-width: 1312px !important;
+  margin: 0 auto !important;
+  padding: 10px 32px 80px 32px !important;
+  display: flex !important;
+  gap: 60px !important;
+  box-sizing: border-box !important;
+  align-items: flex-start !important;
+}
+
+.gucci-search-nav-col {
+  width: 220px !important;
+  flex-shrink: 0 !important;
+  padding-top: 106px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 32px !important;
+}
+
+.gucci-search-nav-header {
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.15em !important;
+  text-transform: uppercase !important;
+  color: #111111 !important;
+  margin-bottom: 12px !important;
+  display: block !important;
+}
+
+.gucci-search-nav-links {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 10px !important;
+}
+
+.gucci-search-nav-link {
+  color: #111111 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 4px !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  transition: opacity 0.2s ease !important;
+  display: inline-block !important;
+}
+
+.gucci-search-nav-link:hover {
+  opacity: 0.6 !important;
+}
+
+.gucci-search-main-col {
+  flex: 1 !important;
+  min-width: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.gucci-search-form-container {
+  width: 100% !important;
+  max-width: 520px !important;
+  margin-bottom: 40px !important;
+}
+
+.gucci-search-bar-row {
+  display: flex !important;
+  align-items: baseline !important;
+  border-bottom: 1px solid #111111 !important;
+  padding-bottom: 6px !important;
+  width: 100% !important;
+}
+
+.gucci-search-for-label {
+  font-size: 13px !important;
+  color: #767676 !important;
+  font-weight: 400 !important;
+  margin-right: 8px !important;
+  white-space: nowrap !important;
+  user-select: none !important;
+}
+
+.gucci-search-native-input {
+  flex: 1 !important;
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+  font-size: 13px !important;
+  color: #111111 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  font-family: inherit !important;
+}
+
+.gucci-search-trending-row {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  margin-top: 14px !important;
+  font-size: 12px !important;
+  flex-wrap: wrap !important;
+}
+
+.gucci-search-trending-label {
+  color: #767676 !important;
+  font-weight: 400 !important;
+}
+
+.gucci-search-trending-link {
+  color: #111111 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px !important;
+  font-size: 12px !important;
+  transition: opacity 0.2s ease !important;
+}
+
+.gucci-search-trending-link:hover {
+  opacity: 0.6 !important;
+}
+
+.gucci-coveted-heading {
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.15em !important;
+  text-transform: uppercase !important;
+  color: #111111 !important;
+  margin-bottom: 20px !important;
+  display: block !important;
+}
+
+.gucci-coveted-products-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 24px !important;
+  width: 100% !important;
+}
+
+.gucci-coveted-item {
+  display: flex !important;
+  flex-direction: column !important;
+  text-decoration: none !important;
+  color: #111111 !important;
+}
+
+.gucci-coveted-badge {
+  font-size: 10px !important;
+  color: #767676 !important;
+  letter-spacing: 0.05em !important;
+  height: 16px !important;
+  margin-bottom: 6px !important;
+  display: block !important;
+  text-transform: uppercase !important;
+}
+
+.gucci-coveted-image-box {
+  width: 100% !important;
+  aspect-ratio: 1 / 1 !important;
+  background: #fbfbfb !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+}
+
+.gucci-coveted-image-box img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  transition: transform 0.3s ease !important;
+}
+
+.gucci-coveted-item:hover img {
+  transform: scale(1.03) !important;
+}
+
+.gucci-coveted-name {
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  color: #111111 !important;
+  margin: 12px 0 4px 0 !important;
+  line-height: 1.3 !important;
+}
+
+.gucci-coveted-cost {
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  color: #111111 !important;
+}
+
+@media (max-width: 900px) {
+  .gucci-search-content-grid {
+    flex-direction: column !important;
+    gap: 30px !important;
+  }
+
+  .gucci-search-nav-col {
+    width: 100% !important;
+    padding-top: 0 !important;
+  }
+
+  .gucci-coveted-products-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .gucci-coveted-products-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Homepage header: transparent until scrolled */
+.template-index s-header-scroll {
+  position: relative !important;
+  transition: background-color 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+    color 0.4s ease,
+    border-color 0.4s ease,
+    box-shadow 0.5s ease !important;
+}
+
+.template-index s-header-scroll::before {
+  content: '' !important;
+  position: absolute !important;
+  inset: 0 !important;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0) 100%) !important;
+  pointer-events: none !important;
+  z-index: -1 !important;
+  opacity: 1 !important;
+  transition: opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.template-index s-header-scroll:not([data-scrolled]) {
+  color: #ffffff !important;
+  background-color: rgba(255, 255, 255, 0) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0) !important;
+  box-shadow: none !important;
+}
+
+.template-index s-header-scroll:not([data-scrolled]) * {
+  color: inherit !important;
+  border-color: rgba(255, 255, 255, 0.35) !important;
+  transition: color 0.4s ease, border-color 0.4s ease, opacity 0.2s ease !important;
+}
+
+.template-index s-header-scroll:not([data-scrolled]) svg {
+  stroke: currentColor !important;
+  transition: stroke 0.4s ease !important;
+}
+
+.template-index s-header-scroll[data-scrolled] {
+  color: #111111 !important;
+  background-color: rgba(255, 255, 255, 0.98) !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+}
+
+.template-index s-header-scroll[data-scrolled]::before {
+  opacity: 0 !important;
+}
+
+.template-index s-header-scroll[data-scrolled] * {
+  color: inherit !important;
+  transition: color 0.4s ease, border-color 0.4s ease, opacity 0.2s ease !important;
+}
+
+.template-index s-header-scroll[data-scrolled] svg {
+  stroke: currentColor !important;
+  transition: stroke 0.4s ease !important;
+}
+
+/* On internal pages (Search, Collections, Products, etc.), header is ALWAYS solid white with dark text */
+body:not(.template-index) s-header-scroll,
+body:not(.template-index) s-header-scroll:not([data-scrolled]),
+body:not(.template-index) s-header-scroll[data-scrolled] {
+  color: #111111 !important;
+  background: #ffffff !important;
+  background-image: none !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08) !important;
+}
+
+body:not(.template-index) s-header-scroll *,
+body:not(.template-index) s-header-scroll:not([data-scrolled]) *,
+body:not(.template-index) s-header-scroll[data-scrolled] * {
+  color: inherit !important;
+  border-color: rgba(0, 0, 0, 0.15) !important;
+}
+
+body:not(.template-index) s-header-scroll svg,
+body:not(.template-index) s-header-scroll:not([data-scrolled]) svg,
+body:not(.template-index) s-header-scroll[data-scrolled] svg {
+  stroke: #111111 !important;
+}
+
+body:not(.template-index) main#main-content {
+  padding-top: 80px !important;
+}
+
+/* ==========================================================================
+             GUCCI LUXURY FOOTER (Dark Theme with Giant Watermark)
+             ========================================================================== */
+.gucci-footer-wrapper {
+  background-color: #070709 !important;
+  color: #ffffff !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  width: 100% !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.gucci-footer-inner {
+  max-width: 1360px !important;
+  margin: 0 auto !important;
+  padding: 70px 48px 40px 48px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 52px !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+@media (max-width: 768px) {
+  .gucci-footer-inner {
+    padding: 48px 24px 32px 24px !important;
+    gap: 40px !important;
+  }
+}
+
+.gucci-footer-newsletter {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  text-align: center !important;
+  max-width: 640px !important;
+  margin: 0 auto !important;
+  width: 100% !important;
+}
+
+.gucci-footer-news-title {
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase !important;
+  color: #ffffff !important;
+  margin: 0 0 12px 0 !important;
+}
+
+.gucci-footer-news-sub {
+  font-size: 13.5px !important;
+  line-height: 1.6 !important;
+  color: #9c9ca3 !important;
+  margin: 0 0 24px 0 !important;
+}
+
+.gucci-footer-form {
+  display: flex !important;
+  align-items: center !important;
+  width: 100% !important;
+  max-width: 480px !important;
+  margin: 0 auto !important;
+  border: none !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35) !important;
+  padding-bottom: 8px !important;
+  transition: border-color 0.25s ease !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.gucci-footer-form:focus-within {
+  border-bottom-color: #ffffff !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.gucci-footer-input,
+.gucci-footer-input:focus,
+.gucci-footer-input:focus-visible,
+.gucci-footer-input:focus-within,
+.gucci-footer-input:active {
+  flex: 1 !important;
+  border: none !important;
+  outline: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  font-size: 14px !important;
+  color: #ffffff !important;
+  padding: 6px 0 !important;
+  letter-spacing: 0.08em !important;
+  font-family: inherit !important;
+  border-radius: 0 !important;
+}
+
+.gucci-footer-input::placeholder {
+  color: #6c6c70 !important;
+  font-weight: 300 !important;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase !important;
+}
+
+.gucci-footer-submit,
+.gucci-footer-submit:focus,
+.gucci-footer-submit:focus-visible {
+  background: transparent !important;
+  border: none !important;
+  outline: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  cursor: pointer !important;
+  padding: 4px 8px !important;
+  color: #ffffff !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: transform 0.2s ease, opacity 0.2s ease !important;
+}
+
+.gucci-footer-submit:hover {
+  transform: translateX(3px) !important;
+  opacity: 0.7 !important;
+}
+
+.gucci-footer-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important;
+  gap: 32px 40px !important;
+  padding-top: 40px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  position: relative !important;
+  align-items: start !important;
+}
+
+@media (min-width: 1025px) {
+  .gucci-footer-grid>.gucci-footer-col:nth-of-type(1) {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+  }
+
+  .gucci-footer-grid>.gucci-footer-col:nth-of-type(2) {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+  }
+
+  .gucci-footer-grid>.gucci-footer-col:nth-of-type(3) {
+    grid-column: 3 !important;
+    grid-row: 1 !important;
+  }
+
+  .gucci-footer-grid>.gucci-footer-col.gucci-footer-col--contact {
+    grid-column: 4 !important;
+    grid-row: 1 / span 2 !important;
+  }
+
+  .gucci-footer-watermark {
+    grid-column: 1 / span 3 !important;
+    grid-row: 2 !important;
+    position: relative !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 80px !important;
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    gap: clamp(14px, 2.2vw, 36px) !important;
+    font-size: clamp(3.6rem, 6.2vw, 5.8rem) !important;
+    font-weight: 800 !important;
+    text-transform: uppercase !important;
+    color: rgba(255, 255, 255, 0.32) !important;
+    pointer-events: none !important;
+    user-select: none !important;
+    z-index: 0 !important;
+    line-height: 1 !important;
+    font-family: inherit !important;
+    margin-top: 20px !important;
+    margin-bottom: 12px !important;
+  }
+
+  .gucci-footer-watermark span {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex: 0 0 auto !important;
+    text-align: center !important;
+  }
+}
+
+@media (max-width: 1024px) and (min-width: 769px) {
+  .gucci-footer-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 36px !important;
+  }
+
+  .gucci-footer-watermark {
+    grid-column: 1 / -1 !important;
+    width: 100% !important;
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    gap: clamp(12px, 2vw, 24px) !important;
+    font-size: clamp(3rem, 6vw, 4.6rem) !important;
+    font-weight: 800 !important;
+    color: rgba(255, 255, 255, 0.32) !important;
+    padding: 20px 0 !important;
+  }
+
+  .gucci-footer-watermark span {
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
+    text-align: center !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .gucci-footer-grid {
+    grid-template-columns: 1fr !important;
+    gap: 32px !important;
+  }
+
+  .gucci-footer-watermark {
+    grid-column: 1 / -1 !important;
+    width: 100% !important;
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    gap: clamp(6px, 1.8vw, 14px) !important;
+    font-size: clamp(2.2rem, 7.5vw, 3.4rem) !important;
+    font-weight: 800 !important;
+    color: rgba(255, 255, 255, 0.32) !important;
+    padding: 24px 0 12px 0 !important;
+  }
+
+  .gucci-footer-watermark span {
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
+    text-align: center !important;
+  }
+}
+
+.gucci-footer-col {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 18px !important;
+}
+
+.gucci-footer-heading {
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.15em !important;
+  text-transform: uppercase !important;
+  color: #ffffff !important;
+  margin: 0 !important;
+}
+
+.gucci-footer-links {
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 14px !important;
+}
+
+.gucci-footer-link {
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  color: #a1a1aa !important;
+  text-decoration: none !important;
+  letter-spacing: 0.02em !important;
+  transition: color 0.2s ease !important;
+  display: inline-block !important;
+  background: none !important;
+  border: none !important;
+  padding: 0 !important;
+  text-align: left !important;
+  cursor: pointer !important;
+}
+
+.gucci-footer-link:hover {
+  color: #ffffff !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px !important;
+}
+
+.gucci-footer-contact-info {
+  font-size: 15px !important;
+  line-height: 1.8 !important;
+  color: #a1a1aa !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+}
+
+.gucci-footer-label {
+  font-weight: 700 !important;
+  font-size: 15px !important;
+  color: #ffffff !important;
+  display: inline !important;
+  margin-right: 5px !important;
+}
+
+.gucci-footer-simple-val {
+  font-weight: 400 !important;
+  font-size: 15px !important;
+  color: #a1a1aa !important;
+  text-decoration: none !important;
+  display: inline !important;
+  transition: color 0.2s ease !important;
+}
+
+.gucci-footer-simple-val:hover {
+  color: #ffffff !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px !important;
+}
+
+.gucci-footer-boutique-title {
+  font-weight: 700 !important;
+  font-size: 15px !important;
+  color: #ffffff !important;
+  letter-spacing: 0.08em !important;
+  margin: 0 !important;
+}
+
+.gucci-footer-bottom {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: wrap !important;
+  gap: 18px !important;
+  padding-top: 36px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  font-size: 13px !important;
+  color: #8e8e93 !important;
+  letter-spacing: 0.08em !important;
+}
+
+.gucci-footer-bottom-left {
+  display: flex !important;
+  align-items: center !important;
+  gap: 16px !important;
+  text-transform: uppercase !important;
+  color: #8e8e93 !important;
+}
+
+.gucci-footer-bottom-right {
+  display: flex !important;
+  align-items: center !important;
+  gap: 20px !important;
+  flex-wrap: wrap !important;
+  color: #8e8e93 !important;
+}
+
+.gucci-footer-bottom-link {
+  color: #8e8e93 !important;
+  text-decoration: none !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.08em !important;
+  font-size: 13px !important;
+  transition: color 0.2s ease !important;
+}
+
+.gucci-footer-bottom-link:hover {
+  color: #ffffff !important;
+}
+
+
+/* Additional helper styles for Dawn Gucci Integration */
+.gucci-contact-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase !important;
+  color: #111111 !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  height: 40px !important;
+  cursor: pointer !important;
+  transition: none !important;
+}
+
+.gucci-contact-btn:hover,
+.gucci-contact-btn:focus,
+.gucci-contact-btn:active {
+  opacity: 1 !important;
+  background: transparent !important;
+  text-decoration: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+body.template-index .gucci-header-sticky-wrapper:not(.gucci-header--scrolled) .gucci-contact-btn:hover {
+  color: #ffffff !important;
+  opacity: 1 !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6) !important;
+}
+
+.gucci-header-sticky-wrapper.gucci-header--scrolled .gucci-contact-btn:hover,
+.gucci-header-sticky-wrapper.gucci-header--always-solid .gucci-contact-btn:hover,
+body:not(.template-index) .gucci-contact-btn:hover {
+  color: #111111 !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+
+.gucci-brand-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-decoration: none !important;
+  color: #111111 !important;
+  transition: opacity 0.2s ease !important;
+  padding: 8px 0 !important;
+}
+
+.gucci-brand-link:hover {
+  opacity: 0.8 !important;
+}
+
+.gucci-brand-text {
+  font-family: var(--font-heading-family, serif) !important;
+  font-size: clamp(20px, 3vw, 30px) !important;
+  letter-spacing: 0.35em !important;
+  margin-right: -0.35em !important;
+  text-transform: uppercase !important;
+  font-weight: 300 !important;
+  user-select: none !important;
+  color: #111111 !important;
+  display: inline-block !important;
+  text-align: center !important;
+}
+
+.gucci-cart-badge {
+  position: absolute !important;
+  top: -4px !important;
+  right: -6px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 13px !important;
+  height: 13px !important;
+  font-size: 8px !important;
+  font-weight: 600 !important;
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border-radius: 50% !important;
+}
+
+.gucci-menu-text {
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase !important;
+  color: inherit !important;
+  user-select: none !important;
+  display: inline-block !important;
+  line-height: 1 !important;
+  transition: color 0.3s ease, text-shadow 0.3s ease !important;
+}
+
+.gucci-search-dialog {
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  max-width: 100vw !important;
+  width: 100vw !important;
+  max-height: 100vh !important;
+  height: 100vh !important;
+}
+
+.gucci-search-dialog::backdrop {
+  background: #ffffff !important;
+}
+
+/* ==========================================================================
+   Gucci Header: Transparent at Top -> Solid White on Scroll
+   ========================================================================== */
+.shopify-section-group-header-group,
+.section-header,
+.section-header.shopify-section-group-header-group,
+.header-wrapper {
+  z-index: 99999 !important;
+  position: relative !important;
+}
+
+#MainContent {
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+.gucci-header-sticky-wrapper {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  z-index: 999999 !important;
+  background-color: transparent !important;
+  border-bottom: 1px solid transparent !important;
+  box-shadow: none !important;
+  transition: background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+/* Scrolled state & Non-Homepage pages: Solid White background with luxury border & elevation */
+.gucci-header-sticky-wrapper.gucci-header--scrolled,
+.gucci-header-sticky-wrapper.gucci-header--always-solid,
+body:not(.template-index) .gucci-header-sticky-wrapper {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+}
+
+/* Homepage Default / Unscrolled state (White text & icons over hero artwork) */
+body.template-index .gucci-header-sticky-wrapper:not(.gucci-header--scrolled) .gucci-contact-btn {
+  color: #ffffff !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6) !important;
+}
+
+body.template-index .gucci-header-sticky-wrapper:not(.gucci-header--scrolled) .gucci-brand-text {
+  color: #ffffff !important;
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.6) !important;
+}
+
+body.template-index .gucci-header-sticky-wrapper:not(.gucci-header--scrolled) .gucci-brand-img {
+  filter: brightness(0) invert(1) drop-shadow(0 1px 4px rgba(0, 0, 0, 0.6)) !important;
+}
+
+body.template-index .gucci-header-sticky-wrapper:not(.gucci-header--scrolled) .gucci-icon-box {
+  color: #ffffff !important;
+}
+
+body.template-index .gucci-header-sticky-wrapper:not(.gucci-header--scrolled) .gucci-icon-box svg {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.6)) !important;
+}
+
+body.template-index .gucci-header-sticky-wrapper:not(.gucci-header--scrolled) .gucci-menu-btn,
+body.template-index .gucci-header-sticky-wrapper:not(.gucci-header--scrolled) .gucci-menu-text {
+  color: #ffffff !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6) !important;
+}
+
+body.template-index .gucci-header-sticky-wrapper:not(.gucci-header--scrolled) .gucci-menu-btn svg {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.6)) !important;
+}
+
+body.template-index .gucci-header-sticky-wrapper:not(.gucci-header--scrolled) .gucci-cart-badge {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+/* Scrolled Header Elements & Non-Homepage Elements (Black text/icons on white bg) */
+.gucci-header-sticky-wrapper.gucci-header--scrolled .gucci-contact-btn,
+.gucci-header-sticky-wrapper.gucci-header--always-solid .gucci-contact-btn,
+body:not(.template-index) .gucci-contact-btn {
+  color: #111111 !important;
+  text-shadow: none !important;
+}
+
+.gucci-header-sticky-wrapper.gucci-header--scrolled .gucci-brand-text,
+.gucci-header-sticky-wrapper.gucci-header--always-solid .gucci-brand-text,
+body:not(.template-index) .gucci-brand-text {
+  color: #111111 !important;
+  text-shadow: none !important;
+}
+
+.gucci-header-sticky-wrapper.gucci-header--scrolled .gucci-brand-img,
+.gucci-header-sticky-wrapper.gucci-header--always-solid .gucci-brand-img,
+body:not(.template-index) .gucci-brand-img {
+  filter: none !important;
+}
+
+.gucci-header-sticky-wrapper.gucci-header--scrolled .gucci-icon-box,
+.gucci-header-sticky-wrapper.gucci-header--always-solid .gucci-icon-box,
+body:not(.template-index) .gucci-icon-box {
+  color: #111111 !important;
+}
+
+.gucci-header-sticky-wrapper.gucci-header--scrolled .gucci-icon-box svg,
+.gucci-header-sticky-wrapper.gucci-header--always-solid .gucci-icon-box svg,
+body:not(.template-index) .gucci-icon-box svg {
+  color: #111111 !important;
+  stroke: #111111 !important;
+  filter: none !important;
+}
+
+.gucci-header-sticky-wrapper.gucci-header--scrolled .gucci-menu-btn,
+.gucci-header-sticky-wrapper.gucci-header--scrolled .gucci-menu-text,
+.gucci-header-sticky-wrapper.gucci-header--always-solid .gucci-menu-btn,
+.gucci-header-sticky-wrapper.gucci-header--always-solid .gucci-menu-text,
+body:not(.template-index) .gucci-menu-btn,
+body:not(.template-index) .gucci-menu-text {
+  color: #111111 !important;
+  text-shadow: none !important;
+}
+
+.gucci-header-sticky-wrapper.gucci-header--scrolled .gucci-menu-btn svg,
+.gucci-header-sticky-wrapper.gucci-header--always-solid .gucci-menu-btn svg,
+body:not(.template-index) .gucci-menu-btn svg {
+  color: #111111 !important;
+  stroke: #111111 !important;
+  filter: none !important;
+}
+
+.gucci-header-sticky-wrapper.gucci-header--scrolled .gucci-cart-badge,
+.gucci-header-sticky-wrapper.gucci-header--always-solid .gucci-cart-badge,
+body:not(.template-index) .gucci-cart-badge {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Element color & style transitions */
+.gucci-contact-btn,
+.gucci-brand-text,
+.gucci-brand-img,
+.gucci-icon-box,
+.gucci-icon-box svg,
+.gucci-menu-btn,
+.gucci-menu-btn svg,
+.gucci-cart-badge {
+  transition: color 0.3s ease, stroke 0.3s ease, filter 0.3s ease, text-shadow 0.3s ease, background-color 0.3s ease !important;
+}
+
+/* Non-homepage page-width offset so fixed header doesn't cover content */
+body:not(.template-index) #MainContent {
+  padding-top: 73px !important;
+}
+
+@media (max-width: 1024px) {
+  body:not(.template-index) #MainContent {
+    padding-top: 57px !important;
+  }
+}
+
+/* Explicit Screenshot Matching Overrides for Search Flyout */
+.gucci-search-close-btn {
+  margin-left: auto !important;
+  background: transparent !important;
+  border: none !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  color: #111111 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px !important;
+  cursor: pointer !important;
+  padding: 6px 0 !important;
+  transition: opacity 0.2s ease !important;
+}
+
+.gucci-search-close-btn:hover {
+  opacity: 0.6 !important;
+}
+
+.gucci-search-logo span {
+  font-family: var(--font-heading-family, serif) !important;
+  font-size: 26px !important;
+  letter-spacing: 0.35em !important;
+  text-transform: uppercase !important;
+  font-weight: 300 !important;
+  color: #111111 !important;
+}
+
+.gucci-search-nav-col {
+  width: 220px !important;
+  flex-shrink: 0 !important;
+  padding-top: 80px !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.gucci-search-nav-header {
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.16em !important;
+  text-transform: uppercase !important;
+  color: #111111 !important;
+  margin-bottom: 12px !important;
+  display: block !important;
+}
+
+.gucci-search-nav-link {
+  color: #111111 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 4px !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  margin-bottom: 8px !important;
+  display: block !important;
+}
+
+.gucci-search-for-label {
+  font-size: 12px !important;
+  color: #555555 !important;
+  font-weight: 400 !important;
+  margin-right: 8px !important;
+}
+
+.gucci-search-trending-label {
+  font-size: 12px !important;
+  color: #666666 !important;
+  font-weight: 400 !important;
+  margin-right: 6px !important;
+}
+
+.gucci-search-trending-link {
+  font-size: 12px !important;
+  color: #111111 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px !important;
+  margin-right: 8px !important;
+}
+
+.gucci-coveted-heading {
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.16em !important;
+  text-transform: uppercase !important;
+  color: #111111 !important;
+  margin-bottom: 16px !important;
+  display: block !important;
+}
+
+.gucci-coveted-badge {
+  font-size: 10px !important;
+  color: #888888 !important;
+  letter-spacing: 0.04em !important;
+  min-height: 16px !important;
+  margin-bottom: 6px !important;
+  display: block !important;
+}
+
+.gucci-coveted-image-box {
+  width: 100% !important;
+  aspect-ratio: 1 / 1 !important;
+  background: #fbfbfb !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+}
+
+.gucci-coveted-image-box img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+}
+
+.gucci-coveted-name {
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  color: #111111 !important;
+  margin: 12px 0 4px 0 !important;
+  line-height: 1.35 !important;
+}
+
+.gucci-coveted-cost {
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  color: #111111 !important;
+}
+
+/* ==========================================================================
+   ULTRA-LUXURY GUCCI SEARCH INPUT BAR (Matches User Screenshot & Fixes Grey Box)
+   ========================================================================== */
+.gucci-search-form-container {
+  width: 100% !important;
+  max-width: 620px !important;
+  margin-bottom: 48px !important;
+}
+
+.gucci-search-for-label {
+  display: block !important;
+  font-size: 11px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.04em !important;
+  color: #767676 !important;
+  margin-bottom: 6px !important;
+  text-transform: none !important;
+  line-height: 1.2 !important;
+  user-select: none !important;
+}
+
+.gucci-search-input-wrapper {
+  width: 100% !important;
+  border-bottom: 1px solid #000000 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  position: relative !important;
+  display: block !important;
+  background: transparent !important;
+}
+
+#gucci-search-input-field,
+.gucci-search-native-input,
+input#gucci-search-input-field,
+input.gucci-search-native-input,
+input[type="search"]#gucci-search-input-field,
+input[type="search"].gucci-search-native-input {
+  width: 100% !important;
+  height: 34px !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
+  padding: 0 0 6px 0 !important;
+  margin: 0 !important;
+  font-family: inherit !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  color: #000000 !important;
+  line-height: 1.4 !important;
+}
+
+#gucci-search-input-field:focus,
+#gucci-search-input-field:focus-visible,
+.gucci-search-native-input:focus,
+.gucci-search-native-input:focus-visible,
+input#gucci-search-input-field:focus,
+input#gucci-search-input-field:focus-visible {
+  outline: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  background: transparent !important;
+}
+
+/* Remove default browser search clear (x) and magnifier buttons */
+#gucci-search-input-field::-webkit-search-decoration,
+#gucci-search-input-field::-webkit-search-cancel-button,
+#gucci-search-input-field::-webkit-search-results-button,
+#gucci-search-input-field::-webkit-search-results-decoration,
+.gucci-search-native-input::-webkit-search-decoration,
+.gucci-search-native-input::-webkit-search-cancel-button,
+.gucci-search-native-input::-webkit-search-results-button,
+.gucci-search-native-input::-webkit-search-results-decoration {
+  -webkit-appearance: none !important;
+  display: none !important;
+}
+
+.gucci-search-trending-row {
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 16px !important;
+  margin-top: 14px !important;
+  font-size: 12px !important;
+}
+
+.gucci-search-trending-label {
+  color: #767676 !important;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+}
+
+.gucci-search-trending-link {
+  color: #000000 !important;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px !important;
+  transition: opacity 0.2s ease !important;
+}
+
+.gucci-search-trending-link:hover {
+  opacity: 0.6 !important;
+}
+
+/* ==========================================================================
+   GUCCI MENU DRAWER - EXACT SCREENSHOT TYPOGRAPHY & LAYOUT (Home, About, All Collection, Contact)
+   ========================================================================== */
+dialog#gucci-menu-drawer {
+  background-color: #ffffff !important;
+  color: #111111 !important;
+  width: 100vw !important;
+  max-width: 440px !important;
+  height: 100vh !important;
+  max-height: 100vh !important;
+  border: none !important;
+  border-left: 1px solid rgba(0, 0, 0, 0.08) !important;
+  box-shadow: -10px 0 40px rgba(0, 0, 0, 0.15) !important;
+  padding: 0 !important;
+  margin: 0 0 0 auto !important;
+  position: fixed !important;
+  top: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  z-index: 99999 !important;
+  overflow-y: auto !important;
+}
+
+dialog#gucci-menu-drawer::backdrop {
+  background: rgba(0, 0, 0, 0.5) !important;
+  backdrop-filter: blur(4px) !important;
+}
+
+.gucci-menu-drawer-inner {
+  padding: 70px 48px 48px 48px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  min-height: 100vh !important;
+  box-sizing: border-box !important;
+  position: relative !important;
+}
+
+.gucci-menu-close-btn {
+  position: absolute !important;
+  top: 24px !important;
+  right: 28px !important;
+  width: 38px !important;
+  height: 38px !important;
+  border-radius: 50% !important;
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: none !important;
+  cursor: pointer !important;
+  transition: opacity 0.2s ease, transform 0.2s ease !important;
+  z-index: 10 !important;
+}
+
+.gucci-menu-close-btn:hover {
+  opacity: 0.8 !important;
+  transform: scale(1.05) !important;
+}
+
+.gucci-menu-nav-list {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 24px !important;
+  margin-top: 20px !important;
+}
+
+.gucci-menu-main-link {
+  font-family: inherit !important;
+  font-size: 19px !important;
+  font-weight: 400 !important;
+  color: #111111 !important;
+  text-decoration: none !important;
+  display: inline-block !important;
+  transition: opacity 0.2s ease !important;
+  line-height: 1.3 !important;
+}
+
+.gucci-menu-main-link:hover {
+  opacity: 0.6 !important;
+}
+
+/* All Collection Accordion */
+.gucci-menu-accordion {
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.gucci-menu-accordion-summary {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  font-family: inherit !important;
+  font-size: 19px !important;
+  font-weight: 400 !important;
+  color: #111111 !important;
+  cursor: pointer !important;
+  list-style: none !important;
+  user-select: none !important;
+  transition: opacity 0.2s ease !important;
+  line-height: 1.3 !important;
+}
+
+.gucci-menu-accordion-summary::-webkit-details-marker {
+  display: none !important;
+}
+
+.gucci-menu-accordion-summary:hover {
+  opacity: 0.6 !important;
+}
+
+.gucci-menu-chevron {
+  width: 16px !important;
+  height: 16px !important;
+  transition: transform 0.25s ease !important;
+}
+
+details[open] .gucci-menu-chevron {
+  transform: rotate(180deg) !important;
+}
+
+.gucci-menu-sub-list {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 14px !important;
+  padding: 18px 0 6px 18px !important;
+  border-left: 1px solid rgba(0, 0, 0, 0.12) !important;
+  margin: 14px 0 8px 4px !important;
+}
+
+.gucci-menu-sub-item {
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  color: #555555 !important;
+  text-decoration: none !important;
+  transition: color 0.2s ease !important;
+  display: block !important;
+}
+
+.gucci-menu-sub-item:hover {
+  color: #000000 !important;
+}
+
+.gucci-menu-sub-item.gucci-menu-highlight {
+  color: #000000 !important;
+  font-weight: 600 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 4px !important;
+}
+
+/* Bottom secondary links */
+.gucci-menu-bottom-section {
+  margin-top: auto !important;
+  padding-top: 56px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 14px !important;
+}
+
+.gucci-menu-secondary-link {
+  font-size: 13px !important;
+  color: #767676 !important;
+  text-decoration: none !important;
+  transition: color 0.2s ease !important;
+}
+
+.gucci-menu-secondary-link:hover {
+  color: #000000 !important;
+}
+
+/* ==========================================================================
+   SILKY-SMOOTH NO-JANK NO-BOUNCE ANIMATION (ELIMINATES PAGE SHIFT & JERK)
+   ========================================================================== */
+html {
+  scrollbar-gutter: stable !important;
+}
+
+dialog#gucci-menu-drawer,
+dialog#gucci-contact-drawer {
+  position: fixed !important;
+  inset: 0 0 0 auto !important;
+  top: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  margin: 0 !important;
+  width: 100vw !important;
+  max-width: 440px !important;
+  height: 100vh !important;
+  max-height: 100vh !important;
+  border: none !important;
+  border-left: 1px solid rgba(0, 0, 0, 0.08) !important;
+  box-shadow: -10px 0 45px rgba(0, 0, 0, 0.12) !important;
+  padding: 0 !important;
+  z-index: 99999 !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  -webkit-overflow-scrolling: touch !important;
+
+  /* Initial hidden state off-screen to the right */
+  transform: translate3d(100%, 0, 0) !important;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1) !important;
+  will-change: transform !important;
+}
+
+dialog#gucci-menu-drawer.is-open,
+dialog#gucci-contact-drawer.is-open {
+  transform: translate3d(0, 0, 0) !important;
+}
+
+dialog#gucci-menu-drawer.is-closing,
+dialog#gucci-contact-drawer.is-closing {
+  transform: translate3d(100%, 0, 0) !important;
+  transition: transform 0.28s cubic-bezier(0.32, 0, 0.67, 0) !important;
+}
+
+/* Backdrop Fade */
+dialog#gucci-menu-drawer::backdrop,
+dialog#gucci-contact-drawer::backdrop {
+  background: rgba(0, 0, 0, 0.45) !important;
+  backdrop-filter: blur(4px) !important;
+  -webkit-backdrop-filter: blur(4px) !important;
+  opacity: 0 !important;
+  transition: opacity 0.32s ease !important;
+}
+
+dialog#gucci-menu-drawer.is-open::backdrop,
+dialog#gucci-contact-drawer.is-open::backdrop {
+  opacity: 1 !important;
+}
+
+dialog#gucci-menu-drawer.is-closing::backdrop,
+dialog#gucci-contact-drawer.is-closing::backdrop {
+  opacity: 0 !important;
+}
+
+/* Search Flyout Smooth Luxury Fade */
+dialog#gucci-predictive-search {
+  opacity: 0 !important;
+  transform: translate3d(0, -8px, 0) !important;
+  transition: opacity 0.32s ease, transform 0.32s cubic-bezier(0.22, 1, 0.36, 1) !important;
+  will-change: transform, opacity !important;
+}
+
+dialog#gucci-predictive-search.is-open {
+  opacity: 1 !important;
+  transform: translate3d(0, 0, 0) !important;
+}
+
+dialog#gucci-predictive-search.is-closing {
+  opacity: 0 !important;
+  transform: translate3d(0, -8px, 0) !important;
+  transition: opacity 0.26s ease, transform 0.26s ease !important;
+}
+
+dialog#gucci-predictive-search::backdrop {
+  background: #ffffff !important;
+  opacity: 0 !important;
+  transition: opacity 0.3s ease !important;
+}
+
+dialog#gucci-predictive-search.is-open::backdrop {
+  opacity: 1 !important;
+}
+
+dialog#gucci-predictive-search.is-closing::backdrop {
+  opacity: 0 !important;
+}
+
+/* ==========================================================================
+   Gucci Luxury 100vh Full-Bleed Hero Banner
+   ========================================================================== */
+.banner {
+  min-height: 100vh !important;
+  min-height: 100svh !important;
+  height: 100vh !important;
+  height: 100svh !important;
+  position: relative !important;
+  overflow: hidden !important;
+  background-color: #070709 !important;
+}
+
+.banner__media {
+  min-height: 100vh !important;
+  min-height: 100svh !important;
+  height: 100vh !important;
+  height: 100svh !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  z-index: 0 !important;
+}
+
+.banner__media>img,
+.banner__media>svg {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  transform: none !important;
+}
+
+@media (max-width: 749px) {
+
+  .banner__media>img,
+  .banner__media>svg {
+    object-position: center center !important;
+    transform: none !important;
+  }
+}
+
+/* Atmospheric luxury gradient: subtle dark top (for transparent header) & soft bottom (for text) */
+.banner::after {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.1) 30%, rgba(0, 0, 0, 0.2) 65%, rgba(0, 0, 0, 0.75) 100%) !important;
+  pointer-events: none !important;
+  z-index: 1 !important;
+  opacity: 1 !important;
+}
+
+.banner__content {
+  min-height: 100vh !important;
+  min-height: 100svh !important;
+  height: 100vh !important;
+  height: 100svh !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-end !important;
+  align-items: center !important;
+  padding-bottom: clamp(32px, 5vh, 60px) !important;
+  padding-left: 20px !important;
+  padding-right: 20px !important;
+  box-sizing: border-box !important;
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+.banner__box {
+  background: transparent !important;
+  max-width: 900px !important;
+  text-align: center !important;
+  padding: 0 !important;
+}
+
+.banner__heading {
+  font-family: var(--font-heading-family, serif) !important;
+  font-size: clamp(32px, 5.5vw, 68px) !important;
+  line-height: 1.05 !important;
+  letter-spacing: -0.02em !important;
+  font-weight: 400 !important;
+  color: #ffffff !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6) !important;
+  margin-bottom: 24px !important;
+}
+
+.banner__buttons .button {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border: 1px solid #ffffff !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.25em !important;
+  text-transform: uppercase !important;
+  padding: 14px 34px !important;
+  min-height: 48px !important;
+  border-radius: 0 !important;
+  transition: all 0.25s ease !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2) !important;
+}
+
+.banner__buttons .button:hover {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+/* ==========================================================================
+   Gucci Luxury View Transitions (Smooth SPA Page Switching)
+   ========================================================================== */
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-old(root) {
+  animation: 0.18s cubic-bezier(0.16, 1, 0.3, 1) both gucci-fade-out;
+}
+
+::view-transition-new(root) {
+  animation: 0.22s cubic-bezier(0.16, 1, 0.3, 1) both gucci-fade-in;
+}
+
+@keyframes gucci-fade-out {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes gucci-fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* ==========================================================================
+   Gucci Luxury Category Spotlight Grid (Full Width)
+   ========================================================================== */
+.gucci-spotlight-wrapper {
+  background-color: #ffffff !important;
+  color: #111111 !important;
+  width: 100% !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.gucci-spotlight-inner {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 clamp(20px, 3.5vw, 64px) !important;
+  box-sizing: border-box !important;
+}
+
+.gucci-spotlight-header {
+  text-align: center !important;
+  margin-bottom: clamp(36px, 5vw, 60px) !important;
+}
+
+.gucci-spotlight-title {
+  font-family: inherit !important;
+  font-size: clamp(20px, 2.2vw, 28px) !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase !important;
+  color: #111111 !important;
+  margin: 0 !important;
+}
+
+.gucci-spotlight-subtitle {
+  font-size: 14px !important;
+  color: #666666 !important;
+  margin-top: 10px !important;
+  letter-spacing: 0.05em !important;
+}
+
+.gucci-spotlight-grid {
+  width: 100% !important;
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important;
+  gap: clamp(16px, 2vw, 36px) !important;
+  align-items: start !important;
+  box-sizing: border-box !important;
+}
+
+@media (max-width: 1024px) {
+  .gucci-spotlight-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 40px 20px !important;
+  }
+}
+
+@media (max-width: 749px) {
+  .gucci-spotlight-inner {
+    padding: 0 16px !important;
+  }
+
+  .gucci-spotlight-header {
+    margin-bottom: 24px !important;
+  }
+
+  .gucci-spotlight-title {
+    font-size: 18px !important;
+    letter-spacing: 0.16em !important;
+  }
+
+  .gucci-spotlight-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 22px 14px !important;
+    width: 100% !important;
+    overflow: visible !important;
+  }
+
+  .gucci-spotlight-card {
+    min-width: 0 !important;
+    width: 100% !important;
+    flex: none !important;
+  }
+
+  .gucci-spotlight-label {
+    margin-top: 10px !important;
+    font-size: 11px !important;
+    letter-spacing: 0.12em !important;
+    line-height: 1.3 !important;
+  }
+}
+
+.gucci-spotlight-card {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  text-decoration: none !important;
+  color: inherit !important;
+  cursor: pointer !important;
+  width: 100% !important;
+}
+
+.gucci-spotlight-media {
+  width: 100% !important;
+  aspect-ratio: 1 / 1 !important;
+  height: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  position: relative !important;
+  background: #f4f4f4 !important;
+  overflow: hidden !important;
+}
+
+.gucci-spotlight-img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: cover !important;
+  object-position: center top !important;
+  display: block !important;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  filter: none !important;
+}
+
+.gucci-spotlight-card:hover .gucci-spotlight-img {
+  transform: scale(1.05) !important;
+}
+
+.gucci-spotlight-label {
+  margin-top: 18px !important;
+  font-size: 12.5px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.14em !important;
+  text-transform: uppercase !important;
+  color: #111111 !important;
+  text-align: center !important;
+  transition: opacity 0.2s ease !important;
+}
+
+.gucci-spotlight-card:hover .gucci-spotlight-label {
+  opacity: 0.6 !important;
+}
+
+/* ==========================================================================
+   Gucci Luxury Featured Products Full-Width Carousel Slider
+   ========================================================================== */
+.gucci-featured-section,
+.gucci-featured-section--fullwidth {
+  background-color: #ffffff !important;
+  color: #111111 !important;
+  width: 100% !important;
+  position: relative !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+}
+
+.gucci-featured-inner,
+.gucci-featured-inner--fullwidth {
+  max-width: 100% !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 clamp(20px, 3.5vw, 64px) !important;
+  box-sizing: border-box !important;
+}
+
+.gucci-featured-header-row {
+  display: flex !important;
+  align-items: flex-end !important;
+  justify-content: space-between !important;
+  margin-bottom: clamp(28px, 4vw, 48px) !important;
+  padding: 0 4px !important;
+}
+
+.gucci-featured-header {
+  text-align: left !important;
+}
+
+.gucci-featured-title {
+  font-family: inherit !important;
+  font-size: clamp(20px, 2.3vw, 28px) !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase !important;
+  color: #111111 !important;
+  margin: 0 !important;
+}
+
+.gucci-featured-subtitle {
+  font-size: 13px !important;
+  color: #767676 !important;
+  margin-top: 8px !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  font-weight: 400 !important;
+}
+
+/* Elegant Gucci Carousel Navigation Buttons */
+.gucci-carousel-nav {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+}
+
+.gucci-carousel-nav-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 50% !important;
+  border: 1px solid rgba(0, 0, 0, 0.15) !important;
+  background-color: #ffffff !important;
+  color: #111111 !important;
+  cursor: pointer !important;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  padding: 0 !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04) !important;
+}
+
+.gucci-carousel-nav-btn:hover {
+  background-color: #111111 !important;
+  color: #ffffff !important;
+  border-color: #111111 !important;
+  transform: scale(1.05) !important;
+}
+
+.gucci-carousel-nav-btn:active {
+  transform: scale(0.96) !important;
+}
+
+/* Full-Width Carousel Track */
+.gucci-carousel-viewport {
+  width: 100% !important;
+  overflow: hidden !important;
+  position: relative !important;
+}
+
+.gucci-carousel-track {
+  width: 100% !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: stretch !important;
+  gap: clamp(16px, 2vw, 30px) !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  scroll-behavior: smooth !important;
+  scroll-snap-type: x mandatory !important;
+  -webkit-overflow-scrolling: touch !important;
+  touch-action: pan-y pinch-zoom !important;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+  padding-bottom: 8px !important;
+  box-sizing: border-box !important;
+}
+
+.gucci-carousel-track::-webkit-scrollbar {
+  display: none !important;
+}
+
+/* Card width in full-width carousel */
+.gucci-carousel-card {
+  flex: 0 0 clamp(260px, 22.5vw, 360px) !important;
+  scroll-snap-align: start !important;
+  box-sizing: border-box !important;
+}
+
+@media (max-width: 1024px) {
+  .gucci-carousel-card {
+    flex: 0 0 clamp(230px, 38vw, 300px) !important;
+  }
+}
+
+@media (max-width: 640px) {
+
+  .gucci-featured-inner,
+  .gucci-featured-inner--fullwidth {
+    padding: 0 16px !important;
+  }
+
+  .gucci-featured-header-row {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-end !important;
+    justify-content: space-between !important;
+    gap: 12px !important;
+    margin-bottom: 20px !important;
+  }
+
+  .gucci-featured-header {
+    flex: 1 1 auto !important;
+    text-align: left !important;
+  }
+
+  .gucci-featured-title {
+    font-size: 19px !important;
+    line-height: 1.2 !important;
+  }
+
+  .gucci-featured-subtitle {
+    font-size: 11px !important;
+    margin-top: 4px !important;
+  }
+
+  .gucci-carousel-nav {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    flex: 0 0 auto !important;
+  }
+
+  .gucci-carousel-nav-btn {
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 36px !important;
+    min-height: 36px !important;
+  }
+
+  .gucci-carousel-nav-btn svg {
+    width: 16px !important;
+    height: 16px !important;
+  }
+
+  .gucci-carousel-card {
+    flex: 0 0 clamp(210px, 72vw, 280px) !important;
+  }
+}
+
+.gucci-product-card {
+  display: flex !important;
+  flex-direction: column !important;
+  text-decoration: none !important;
+  color: inherit !important;
+  position: relative !important;
+  cursor: pointer !important;
+}
+
+.gucci-product-media {
+  width: 100% !important;
+  aspect-ratio: 3 / 4 !important;
+  position: relative !important;
+  background-color: #f7f7f8 !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+.gucci-product-img-primary {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s ease !important;
+  display: block !important;
+}
+
+.gucci-product-img-secondary {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  opacity: 0 !important;
+  transition: opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  display: block !important;
+  z-index: 1 !important;
+}
+
+.gucci-product-card:hover .gucci-product-img-secondary {
+  opacity: 1 !important;
+  transform: scale(1.03) !important;
+}
+
+.gucci-product-card:hover .gucci-product-img-primary {
+  transform: scale(1.03) !important;
+}
+
+.gucci-product-info {
+  padding-top: 14px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  text-align: center !important;
+  gap: 6px !important;
+}
+
+.gucci-product-title {
+  font-family: inherit !important;
+  font-size: 12.5px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase !important;
+  color: #111111 !important;
+  margin: 0 !important;
+  line-height: 1.35 !important;
+  transition: opacity 0.2s ease !important;
+}
+
+.gucci-product-card:hover .gucci-product-title {
+  opacity: 0.65 !important;
+}
+
+.gucci-product-price-box {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  color: #666666 !important;
+  letter-spacing: 0.04em !important;
+}
+
+.gucci-product-compare-price {
+  text-decoration: line-through !important;
+  color: #999999 !important;
+  font-size: 12px !important;
+}
+
+.gucci-featured-footer {
+  margin-top: clamp(36px, 4.5vw, 56px) !important;
+  text-align: center !important;
+}
+
+.gucci-featured-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 13px 36px !important;
+  border: 1px solid #111111 !important;
+  background-color: transparent !important;
+  color: #111111 !important;
+  font-size: 11.5px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  box-sizing: border-box !important;
+}
+
+.gucci-featured-btn:hover {
+  background-color: #111111 !important;
+  color: #ffffff !important;
+}
+
+/* ==========================================================================
+   Gucci Luxury Craftsmanship & House Codes Story Section
+   ========================================================================== */
+.gucci-craft-section {
+  width: 100% !important;
+  position: relative !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+}
+
+/* Dark Theme (Obsidian Velvet) */
+.gucci-craft-theme--dark {
+  background-color: #08080a !important;
+  color: #ffffff !important;
+}
+
+.gucci-craft-theme--dark .gucci-craft-eyebrow {
+  color: #a1a1aa !important;
+}
+
+.gucci-craft-theme--dark .gucci-craft-heading {
+  color: #ffffff !important;
+}
+
+.gucci-craft-theme--dark .gucci-craft-quote {
+  color: #f4f4f5 !important;
+  border-left: 2px solid rgba(255, 255, 255, 0.3) !important;
+}
+
+.gucci-craft-theme--dark .gucci-craft-story {
+  color: #a1a1aa !important;
+}
+
+.gucci-craft-theme--dark .gucci-craft-pillar {
+  border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.gucci-craft-theme--dark .gucci-pillar-num {
+  color: #71717a !important;
+}
+
+.gucci-craft-theme--dark .gucci-pillar-title {
+  color: #ffffff !important;
+}
+
+.gucci-craft-theme--dark .gucci-pillar-desc {
+  color: #a1a1aa !important;
+}
+
+.gucci-craft-theme--dark .gucci-craft-badge {
+  background: rgba(0, 0, 0, 0.8) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+}
+
+.gucci-craft-theme--dark .gucci-craft-btn {
+  border: 1px solid #ffffff !important;
+  color: #ffffff !important;
+  background: transparent !important;
+}
+
+.gucci-craft-theme--dark .gucci-craft-btn:hover {
+  background: #ffffff !important;
+  color: #08080a !important;
+}
+
+/* Light Theme (Studio Pure White) */
+.gucci-craft-theme--light {
+  background-color: #ffffff !important;
+  color: #111111 !important;
+}
+
+.gucci-craft-theme--light .gucci-craft-eyebrow {
+  color: #767676 !important;
+}
+
+.gucci-craft-theme--light .gucci-craft-heading {
+  color: #111111 !important;
+}
+
+.gucci-craft-theme--light .gucci-craft-quote {
+  color: #18181b !important;
+  border-left: 2px solid #111111 !important;
+}
+
+.gucci-craft-theme--light .gucci-craft-story {
+  color: #52525b !important;
+}
+
+.gucci-craft-theme--light .gucci-craft-pillar {
+  border-top: 1px solid rgba(0, 0, 0, 0.08) !important;
+}
+
+.gucci-craft-theme--light .gucci-pillar-num {
+  color: #a1a1aa !important;
+}
+
+.gucci-craft-theme--light .gucci-pillar-title {
+  color: #111111 !important;
+}
+
+.gucci-craft-theme--light .gucci-pillar-desc {
+  color: #666666 !important;
+}
+
+.gucci-craft-theme--light .gucci-craft-badge {
+  background: rgba(255, 255, 255, 0.9) !important;
+  color: #111111 !important;
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+}
+
+.gucci-craft-theme--light .gucci-craft-btn {
+  border: 1px solid #111111 !important;
+  color: #111111 !important;
+  background: transparent !important;
+}
+
+.gucci-craft-theme--light .gucci-craft-btn:hover {
+  background: #111111 !important;
+  color: #ffffff !important;
+}
+
+/* Grid & Layout */
+.gucci-craft-inner {
+  max-width: 1320px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  padding: 0 20px !important;
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: clamp(36px, 5vw, 80px) !important;
+  align-items: center !important;
+  box-sizing: border-box !important;
+}
+
+.gucci-craft-inner--reversed {
+  direction: rtl !important;
+}
+
+.gucci-craft-inner--reversed>* {
+  direction: ltr !important;
+}
+
+@media (max-width: 900px) {
+  .gucci-craft-inner {
+    grid-template-columns: 1fr !important;
+    gap: 40px !important;
+    padding: 0 16px !important;
+  }
+}
+
+/* Media Box */
+.gucci-craft-media-wrap {
+  width: 100% !important;
+}
+
+.gucci-craft-media {
+  width: 100% !important;
+  aspect-ratio: 4 / 5 !important;
+  position: relative !important;
+  overflow: hidden !important;
+  background-color: #141416 !important;
+  box-sizing: border-box !important;
+}
+
+.gucci-craft-img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  display: block !important;
+  transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.gucci-craft-media:hover .gucci-craft-img {
+  transform: scale(1.04) !important;
+}
+
+.gucci-craft-badge {
+  position: absolute !important;
+  bottom: 20px !important;
+  left: 20px !important;
+  padding: 8px 16px !important;
+  font-size: 10px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.18em !important;
+  text-transform: uppercase !important;
+  backdrop-filter: blur(8px) !important;
+  z-index: 2 !important;
+}
+
+/* Content Elements */
+.gucci-craft-content-wrap {
+  width: 100% !important;
+}
+
+.gucci-craft-content {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+}
+
+.gucci-craft-eyebrow {
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.25em !important;
+  text-transform: uppercase !important;
+}
+
+.gucci-craft-heading {
+  font-family: inherit !important;
+  font-size: clamp(24px, 2.8vw, 36px) !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.16em !important;
+  text-transform: uppercase !important;
+  margin: 0 !important;
+  line-height: 1.2 !important;
+}
+
+.gucci-craft-quote {
+  margin: 6px 0 4px 0 !important;
+  padding-left: 20px !important;
+  font-size: clamp(15px, 1.3vw, 18px) !important;
+  font-weight: 300 !important;
+  line-height: 1.6 !important;
+  font-style: italic !important;
+  letter-spacing: 0.02em !important;
+}
+
+.gucci-craft-story {
+  font-size: 13.5px !important;
+  line-height: 1.7 !important;
+  letter-spacing: 0.03em !important;
+  margin-top: 4px !important;
+}
+
+.gucci-craft-story p {
+  margin: 0 !important;
+}
+
+/* Pillars */
+.gucci-craft-pillars {
+  display: flex !important;
+  flex-direction: column !important;
+  margin-top: 14px !important;
+}
+
+.gucci-craft-pillar {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 20px !important;
+  padding: 16px 0 !important;
+}
+
+.gucci-pillar-num {
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.15em !important;
+  min-width: 24px !important;
+  padding-top: 2px !important;
+}
+
+.gucci-pillar-text {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 4px !important;
+}
+
+.gucci-pillar-title {
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.16em !important;
+  text-transform: uppercase !important;
+}
+
+.gucci-pillar-desc {
+  font-size: 12.5px !important;
+  margin: 0 !important;
+  line-height: 1.5 !important;
+}
+
+.gucci-craft-action {
+  margin-top: 16px !important;
+}
+
+.gucci-craft-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 14px 40px !important;
+  font-size: 11.5px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.22em !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+/* ==========================================================================
+   Gucci Luxury Campaign Lookbook / Video Banner Section
+   ========================================================================== */
+.gucci-campaign-section {
+  width: 100% !important;
+  position: relative !important;
+  background-color: #070709 !important;
+  overflow: hidden !important;
+}
+
+.gucci-campaign-container {
+  width: 100% !important;
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+}
+
+.gucci-campaign-height--medium {
+  min-height: clamp(450px, 60vh, 650px) !important;
+}
+
+.gucci-campaign-height--large {
+  min-height: clamp(550px, 75vh, 850px) !important;
+}
+
+.gucci-campaign-height--full {
+  min-height: 100vh !important;
+}
+
+.gucci-campaign-media {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: hidden !important;
+  z-index: 1 !important;
+}
+
+.gucci-campaign-video,
+.gucci-campaign-img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  display: block !important;
+}
+
+.gucci-campaign-overlay {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  z-index: 2 !important;
+}
+
+.gucci-campaign-content-wrapper {
+  position: relative !important;
+  z-index: 3 !important;
+  width: 100% !important;
+  max-width: 1320px !important;
+  margin: 0 auto !important;
+  padding: clamp(40px, 6vw, 80px) 20px !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+}
+
+.gucci-campaign-align--center {
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+}
+
+.gucci-campaign-align--bottom_left {
+  align-items: flex-end !important;
+  justify-content: flex-start !important;
+  text-align: left !important;
+}
+
+.gucci-campaign-align--bottom_center {
+  align-items: flex-end !important;
+  justify-content: center !important;
+  text-align: center !important;
+}
+
+.gucci-campaign-content {
+  max-width: 780px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+  color: #111111 !important;
+  background: rgba(255, 255, 255, 0.94) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  padding: clamp(36px, 5vw, 56px) clamp(30px, 6vw, 68px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.8) !important;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.22) !important;
+  box-sizing: border-box !important;
+}
+
+.gucci-campaign-align--center .gucci-campaign-content {
+  align-items: center !important;
+}
+
+.gucci-campaign-align--bottom_center .gucci-campaign-content {
+  align-items: center !important;
+}
+
+.gucci-campaign-eyebrow {
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.3em !important;
+  text-transform: uppercase !important;
+  color: #666666 !important;
+  text-shadow: none !important;
+}
+
+.gucci-campaign-heading {
+  font-family: inherit !important;
+  font-size: clamp(28px, 4vw, 50px) !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.15em !important;
+  text-transform: uppercase !important;
+  color: #111111 !important;
+  margin: 0 !important;
+  line-height: 1.15 !important;
+  text-shadow: none !important;
+}
+
+.gucci-campaign-subheading {
+  font-size: clamp(14px, 1.2vw, 16px) !important;
+  font-weight: 400 !important;
+  line-height: 1.65 !important;
+  color: #333333 !important;
+  letter-spacing: 0.02em !important;
+  margin: 0 !important;
+  text-shadow: none !important;
+}
+
+.gucci-campaign-btn-group {
+  display: flex !important;
+  align-items: center !important;
+  gap: 16px !important;
+  margin-top: 14px !important;
+  flex-wrap: wrap !important;
+}
+
+.gucci-campaign-align--center .gucci-campaign-btn-group,
+.gucci-campaign-align--bottom_center .gucci-campaign-btn-group {
+  justify-content: center !important;
+}
+
+.gucci-campaign-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 15px 36px !important;
+  font-size: 11.5px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.22em !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  box-sizing: border-box !important;
+}
+
+.gucci-campaign-btn--primary {
+  background-color: #111111 !important;
+  color: #ffffff !important;
+  border: 1px solid #111111 !important;
+}
+
+.gucci-campaign-btn--primary:hover {
+  background-color: #333333 !important;
+  color: #ffffff !important;
+  border-color: #333333 !important;
+}
+
+.gucci-campaign-btn--secondary {
+  background-color: transparent !important;
+  color: #111111 !important;
+  border: 1px solid #111111 !important;
+}
+
+.gucci-campaign-btn--secondary:hover {
+  background-color: #111111 !important;
+  color: #ffffff !important;
+}
+
+@media (max-width: 640px) {
+  .gucci-campaign-content-wrapper {
+    padding: 40px 16px !important;
+  }
+
+  .gucci-campaign-btn-group {
+    flex-direction: column !important;
+    width: 100% !important;
+  }
+
+  .gucci-campaign-btn {
+    width: 100% !important;
+  }
+}
+
+/* ==========================================================================
+   Gucci Luxury Client Services Ribbon Section
+   ========================================================================== */
+.gucci-services-section {
+  width: 100% !important;
+  position: relative !important;
+  box-sizing: border-box !important;
+}
+
+/* Light Mode (Default: Clean White Studio Ribbon with subtle borders) */
+.gucci-services--light {
+  background-color: #ffffff !important;
+  color: #111111 !important;
+  border-top: 1px solid rgba(0, 0, 0, 0.08) !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08) !important;
+}
+
+.gucci-services--light .gucci-service-icon {
+  color: #111111 !important;
+}
+
+.gucci-services--light .gucci-service-title {
+  color: #111111 !important;
+}
+
+.gucci-services--light .gucci-service-desc {
+  color: #666666 !important;
+}
+
+.gucci-services--light .gucci-service-link {
+  color: #111111 !important;
+  border-bottom: 1px solid #111111 !important;
+}
+
+.gucci-services--light .gucci-services-title {
+  color: #111111 !important;
+}
+
+/* Dark Mode (Obsidian Black: Matches Dark Footer) */
+.gucci-services--dark {
+  background-color: #070709 !important;
+  color: #ffffff !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+.gucci-services--dark .gucci-service-icon {
+  color: #ffffff !important;
+}
+
+.gucci-services--dark .gucci-service-title {
+  color: #ffffff !important;
+}
+
+.gucci-services--dark .gucci-service-desc {
+  color: #a1a1aa !important;
+}
+
+.gucci-services--dark .gucci-service-link {
+  color: #ffffff !important;
+  border-bottom: 1px solid #ffffff !important;
+}
+
+.gucci-services--dark .gucci-services-title {
+  color: #ffffff !important;
+}
+
+/* Layout */
+.gucci-services-inner {
+  max-width: 1320px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  padding: 0 20px !important;
+  box-sizing: border-box !important;
+}
+
+.gucci-services-header {
+  text-align: center !important;
+  margin-bottom: clamp(32px, 4vw, 48px) !important;
+}
+
+.gucci-services-title {
+  font-family: inherit !important;
+  font-size: clamp(14px, 1.4vw, 18px) !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.22em !important;
+  text-transform: uppercase !important;
+  margin: 0 !important;
+}
+
+.gucci-services-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important;
+  gap: clamp(24px, 3vw, 48px) !important;
+  align-items: start !important;
+}
+
+@media (max-width: 990px) {
+  .gucci-services-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 36px 24px !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .gucci-services-inner {
+    padding: 0 16px !important;
+  }
+
+  .gucci-services-grid {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 28px 16px !important;
+  }
+}
+
+.gucci-service-item {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  text-align: center !important;
+}
+
+.gucci-service-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 40px !important;
+  height: 40px !important;
+  margin-bottom: 10px !important;
+  transition: transform 0.3s ease !important;
+}
+
+.gucci-service-item:hover .gucci-service-icon {
+  transform: translateY(-2px) !important;
+}
+
+.gucci-service-icon svg {
+  width: 24px !important;
+  height: 24px !important;
+  display: block !important;
+}
+
+.gucci-service-title {
+  font-family: inherit !important;
+  font-size: 11.5px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.18em !important;
+  text-transform: uppercase !important;
+  margin: 0 !important;
+  line-height: 1.4 !important;
+}
+
+.gucci-service-desc {
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  line-height: 1.6 !important;
+  letter-spacing: 0.02em !important;
+  margin: 6px 0 0 0 !important;
+  max-width: 240px !important;
+}
+
+.gucci-service-link {
+  display: inline-block !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.14em !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 0 2px 0 !important;
+  margin-top: 8px !important;
+  cursor: pointer !important;
+  transition: opacity 0.2s ease !important;
+}
+
+.gucci-service-link:hover {
+  opacity: 0.6 !important;
+}
+
+/* ==========================================================================
+   Gucci Luxury 100vh Full-Width Split Screen Duo (Bags & Hoodies)
+   ========================================================================== */
+.gucci-split-hero-section {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  background-color: #070709 !important;
+  position: relative !important;
+}
+
+.gucci-split-hero-container {
+  width: 100% !important;
+  min-height: 100vh !important;
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 2px !important;
+  background-color: #000000 !important;
+}
+
+@media (max-width: 900px) {
+  .gucci-split-hero-container {
+    grid-template-columns: 1fr !important;
+    min-height: auto !important;
+  }
+}
+
+.gucci-split-panel {
+  position: relative !important;
+  width: 100% !important;
+  height: 100vh !important;
+  min-height: 650px !important;
+  overflow: hidden !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-end !important;
+  text-decoration: none !important;
+  color: #ffffff !important;
+  cursor: pointer !important;
+  box-sizing: border-box !important;
+}
+
+@media (max-width: 900px) {
+  .gucci-split-panel {
+    height: 80vh !important;
+    min-height: 520px !important;
+  }
+}
+
+.gucci-split-media {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  z-index: 1 !important;
+  overflow: hidden !important;
+}
+
+.gucci-split-img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  display: block !important;
+  transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.gucci-split-panel:nth-child(2) .gucci-split-img,
+.gucci-split-panel--hoodies .gucci-split-img {
+  object-position: 74% top !important;
+}
+
+.gucci-split-panel:hover .gucci-split-img {
+  transform: scale(1.05) !important;
+}
+
+.gucci-split-overlay {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: linear-gradient(180deg,
+      rgba(0, 0, 0, 0.1) 0%,
+      rgba(0, 0, 0, 0.25) 50%,
+      rgba(0, 0, 0, 0.8) 100%) !important;
+  transition: background 0.4s ease !important;
+  z-index: 2 !important;
+}
+
+.gucci-split-panel:hover .gucci-split-overlay {
+  background: linear-gradient(180deg,
+      rgba(0, 0, 0, 0.05) 0%,
+      rgba(0, 0, 0, 0.15) 50%,
+      rgba(0, 0, 0, 0.7) 100%) !important;
+}
+
+.gucci-split-content {
+  position: relative !important;
+  z-index: 3 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 12px !important;
+  text-align: left !important;
+  box-sizing: border-box !important;
+}
+
+/* Left Split: Bags Collection (Frosted Obsidian Card) */
+.gucci-split-panel:nth-child(1) .gucci-split-content,
+.gucci-split-panel--bags .gucci-split-content {
+  background: rgba(7, 7, 9, 0.88) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  padding: clamp(24px, 3.5vw, 40px) clamp(26px, 4vw, 44px) !important;
+  margin: clamp(20px, 4vw, 64px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  box-shadow: 0 16px 45px rgba(0, 0, 0, 0.45) !important;
+  max-width: fit-content !important;
+}
+
+/* Right Split: Hoodies Collection (Frosted Studio White Card) */
+.gucci-split-panel:nth-child(2) .gucci-split-content,
+.gucci-split-panel--hoodies .gucci-split-content {
+  background: rgba(255, 255, 255, 0.94) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  padding: clamp(24px, 3.5vw, 40px) clamp(26px, 4vw, 44px) !important;
+  margin: clamp(20px, 4vw, 64px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.9) !important;
+  box-shadow: 0 16px 45px rgba(0, 0, 0, 0.16) !important;
+  max-width: fit-content !important;
+}
+
+@media (max-width: 640px) {
+
+  .gucci-split-panel:nth-child(1) .gucci-split-content,
+  .gucci-split-panel--bags .gucci-split-content,
+  .gucci-split-panel:nth-child(2) .gucci-split-content,
+  .gucci-split-panel--hoodies .gucci-split-content {
+    margin: 16px !important;
+    padding: 20px 22px !important;
+    max-width: calc(100% - 32px) !important;
+  }
+}
+
+.gucci-split-eyebrow {
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.28em !important;
+  text-transform: uppercase !important;
+  color: rgba(255, 255, 255, 0.85) !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6) !important;
+}
+
+.gucci-split-title {
+  font-family: inherit !important;
+  font-size: clamp(26px, 3.2vw, 44px) !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.16em !important;
+  text-transform: uppercase !important;
+  color: #ffffff !important;
+  margin: 0 !important;
+  line-height: 1.15 !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7) !important;
+}
+
+.gucci-split-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin-top: 10px !important;
+  padding: 13px 34px !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.22em !important;
+  text-transform: uppercase !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.8) !important;
+  background: rgba(0, 0, 0, 0.3) !important;
+  backdrop-filter: blur(8px) !important;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.gucci-split-panel:hover .gucci-split-btn {
+  background: #ffffff !important;
+  color: #070709 !important;
+  border-color: #ffffff !important;
+  transform: translateY(-2px) !important;
+}
+
+/* ==========================================================================
+   Right Split (Hoodies Collection - Light Studio Photography Overrides)
+   ========================================================================== */
+.gucci-split-panel:nth-child(2) .gucci-split-overlay,
+.gucci-split-panel--hoodies .gucci-split-overlay {
+  background: linear-gradient(180deg,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0) 35%,
+      rgba(255, 255, 255, 0.65) 75%,
+      rgba(255, 255, 255, 0.92) 100%) !important;
+}
+
+.gucci-split-panel:nth-child(2):hover .gucci-split-overlay,
+.gucci-split-panel--hoodies:hover .gucci-split-overlay {
+  background: linear-gradient(180deg,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0) 30%,
+      rgba(255, 255, 255, 0.75) 75%,
+      rgba(255, 255, 255, 0.96) 100%) !important;
+}
+
+.gucci-split-panel:nth-child(2) .gucci-split-eyebrow,
+.gucci-split-panel--hoodies .gucci-split-eyebrow {
+  color: #555555 !important;
+  text-shadow: none !important;
+}
+
+.gucci-split-panel:nth-child(2) .gucci-split-title,
+.gucci-split-panel--hoodies .gucci-split-title {
+  color: #070709 !important;
+  font-weight: 500 !important;
+  text-shadow: 0 0 16px rgba(255, 255, 255, 0.95) !important;
+  max-width: 260px !important;
+  line-height: 1.15 !important;
+}
+
+.gucci-split-panel:nth-child(2) .gucci-split-btn,
+.gucci-split-panel--hoodies .gucci-split-btn {
+  color: #ffffff !important;
+  border: 1px solid #070709 !important;
+  background: #070709 !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+.gucci-split-panel:nth-child(2):hover .gucci-split-btn,
+.gucci-split-panel--hoodies:hover .gucci-split-btn {
+  background: #333333 !important;
+  color: #ffffff !important;
+  border-color: #333333 !important;
+  transform: translateY(-2px) !important;
+}
+
+
+/* ==========================================================================
+   BILLYUNAYR - MAISON ABOUT PAGE LUXURY DESIGN SYSTEM (ALL SECTIONS 100% WHITE)
+   ========================================================================== */
+
+body:not(.template-index) .about-hero-section,
+body:not(.template-index) .about-manifesto-section,
+body:not(.template-index) .about-codes-section,
+body:not(.template-index) .about-quote-section,
+body:not(.template-index) .about-archive-section,
+body:not(.template-index) .about-gateway-section {
+  background-color: #ffffff !important;
+  color: #070709 !important;
+}
+
+/* 1. About Maison Hero */
+.about-hero-section {
+  position: relative;
+  background-color: #ffffff !important;
+  color: #070709 !important;
+  overflow: hidden;
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+.about-hero-container {
+  position: relative;
+  min-height: 80vh !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0 24px 0;
+}
+
+.about-hero-media {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.about-hero-media picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.about-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  filter: brightness(0.98) contrast(1.02);
+}
+
+.about-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.4) 100%) !important;
+  pointer-events: none;
+}
+
+.about-hero-content-wrap {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 900px;
+  padding: 1rem 1.5rem 1.5rem 1.5rem;
+  margin: 215px auto 0 auto;
+  text-align: center;
+}
+
+.about-hero-card {
+  background: rgba(255, 255, 255, 0.95) !important;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(0, 0, 0, 0.08) !important;
+  padding: clamp(2.5rem, 5vw, 4.5rem) clamp(1.8rem, 4vw, 3.5rem);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.06);
+}
+
+.about-hero-eyebrow {
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: #666666 !important;
+  margin-bottom: 1.2rem;
+  font-weight: 500;
+}
+
+.about-hero-heading {
+  font-size: clamp(2.2rem, 4.8vw, 4.2rem);
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #070709 !important;
+  line-height: 1.15;
+  margin: 0 0 1.5rem 0;
+  font-family: inherit;
+}
+
+.about-hero-subheading {
+  font-size: clamp(0.95rem, 1.4vw, 1.15rem);
+  line-height: 1.8;
+  color: #444444 !important;
+  max-width: 680px;
+  margin: 0 auto;
+  font-weight: 300;
+  letter-spacing: 0.03em;
+}
+
+@media screen and (max-width: 749px) {
+  .about-hero-container {
+    min-height: 82vh !important;
+    min-height: 580px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-end !important;
+    align-items: stretch !important;
+    padding-bottom: 1.5rem !important;
+  }
+
+  .about-hero-img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center top !important;
+    transform: none !important;
+  }
+
+  .about-hero-overlay {
+    background: linear-gradient(180deg, 
+      rgba(255, 255, 255, 0.02) 0%, 
+      rgba(255, 255, 255, 0.15) 35%, 
+      rgba(255, 255, 255, 0.75) 75%, 
+      #ffffff 100%) !important;
+  }
+
+  .about-hero-content-wrap {
+    padding: 0 1.25rem !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .about-hero-card {
+    padding: 1.75rem 1.25rem !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+    background: rgba(255, 255, 255, 0.94) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+    border: 1px solid rgba(0, 0, 0, 0.08) !important;
+    border-radius: 2px !important;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06) !important;
+  }
+
+  .about-hero-eyebrow {
+    font-size: 0.68rem !important;
+    letter-spacing: 0.28em !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  .about-hero-heading {
+    font-size: 1.55rem !important;
+    letter-spacing: 0.1em !important;
+    line-height: 1.2 !important;
+    margin: 0 0 0.75rem 0 !important;
+  }
+
+  .about-hero-subheading {
+    font-size: 0.85rem !important;
+    line-height: 1.6 !important;
+    color: #4a4a52 !important;
+  }
+}
+
+/* 2. About Maison Manifesto */
+.about-manifesto-section {
+  background-color: #ffffff !important;
+  color: #070709 !important;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.about-manifesto-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+@media screen and (min-width: 990px) {
+  .about-manifesto-container {
+    grid-template-columns: 5fr 7fr;
+    gap: 6rem;
+  }
+}
+
+.about-manifesto-media-col {
+  position: relative;
+}
+
+.about-manifesto-media {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.06);
+  background-color: #f7f7f8 !important;
+}
+
+.about-manifesto-media picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.about-manifesto-img {
+  width: 100%;
+  height: 100%;
+  max-height: 640px;
+  object-fit: cover;
+  display: block;
+  transition: transform 1.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.about-manifesto-media:hover .about-manifesto-img {
+  transform: scale(1.03);
+}
+
+.about-manifesto-badge {
+  display: none !important;
+}
+
+.about-manifesto-eyebrow {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: #777777 !important;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.about-manifesto-heading {
+  font-size: clamp(2rem, 3.6vw, 3.2rem);
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #070709 !important;
+  line-height: 1.2;
+  margin: 0 0 2rem 0;
+}
+
+.about-manifesto-lead {
+  font-size: clamp(1.05rem, 1.3vw, 1.25rem);
+  line-height: 1.85;
+  color: #1a1a1e !important;
+  margin-bottom: 1.8rem;
+  font-weight: 300;
+}
+
+.about-dropcap {
+  float: left;
+  font-size: 3.8rem;
+  line-height: 0.85;
+  padding-right: 0.6rem;
+  padding-top: 0.1rem;
+  font-weight: 500;
+  color: #070709 !important;
+  font-family: inherit;
+}
+
+.about-manifesto-body {
+  font-size: 0.95rem;
+  line-height: 1.85;
+  color: #4a4a52 !important;
+  margin-bottom: 2.8rem;
+}
+
+.about-manifesto-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  padding-top: 2rem;
+}
+
+@media screen and (max-width: 749px) {
+  .about-manifesto-container {
+    padding: 0 1.25rem !important;
+    gap: 2.25rem !important;
+  }
+
+  .about-manifesto-media-col {
+    width: 100% !important;
+  }
+
+  .about-manifesto-media {
+    width: 100% !important;
+    aspect-ratio: 4 / 5 !important;
+    max-height: 440px !important;
+    border-radius: 2px !important;
+    border: 1px solid rgba(0, 0, 0, 0.07) !important;
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.06) !important;
+  }
+
+  .about-manifesto-img {
+    width: 100% !important;
+    height: 100% !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    object-position: center top !important;
+  }
+
+  .about-manifesto-eyebrow {
+    font-size: 0.68rem !important;
+    letter-spacing: 0.28em !important;
+    margin-bottom: 0.6rem !important;
+  }
+
+  .about-manifesto-heading {
+    font-size: 1.65rem !important;
+    letter-spacing: 0.1em !important;
+    line-height: 1.25 !important;
+    margin: 0 0 1.2rem 0 !important;
+  }
+
+  .about-manifesto-lead {
+    font-size: 0.95rem !important;
+    line-height: 1.75 !important;
+    margin-bottom: 1.2rem !important;
+  }
+
+  .about-dropcap {
+    font-size: 2.8rem !important;
+    line-height: 0.85 !important;
+    padding-right: 0.5rem !important;
+  }
+
+  .about-manifesto-body {
+    font-size: 0.88rem !important;
+    line-height: 1.7 !important;
+    margin-bottom: 1.75rem !important;
+  }
+
+  .about-manifesto-stats {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 0.75rem !important;
+    padding-top: 1.5rem !important;
+    border-top: 1px solid rgba(0, 0, 0, 0.08) !important;
+  }
+
+  .about-stat-num {
+    font-size: 1.05rem !important;
+    letter-spacing: 0.05em !important;
+  }
+
+  .about-stat-label {
+    font-size: 0.6rem !important;
+    letter-spacing: 0.12em !important;
+    line-height: 1.35 !important;
+  }
+}
+
+.about-stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.about-stat-num {
+  font-size: clamp(1.2rem, 1.8vw, 1.6rem);
+  letter-spacing: 0.1em;
+  font-weight: 600;
+  color: #070709 !important;
+}
+
+.about-stat-label {
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #666666 !important;
+  line-height: 1.4;
+}
+
+/* 3. About House Codes / Pillars (1st Clean Design Restored) */
+.about-codes-section {
+  background-color: #ffffff !important;
+  color: #070709 !important;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.about-codes-header {
+  max-width: 760px;
+  margin: 0 auto 4rem auto;
+  text-align: center !important;
+}
+
+.about-codes-eyebrow {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: #777777 !important;
+  margin-bottom: 0.8rem;
+  font-weight: 500;
+  text-align: center !important;
+}
+
+.about-codes-title {
+  font-size: clamp(1.8rem, 3.2vw, 2.8rem);
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #070709 !important;
+  margin: 0 auto 1rem auto;
+  text-align: center !important;
+}
+
+.about-codes-desc {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: #555555 !important;
+  margin: 0 auto;
+  max-width: 680px;
+  text-align: center !important;
+}
+
+.about-codes-grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 2rem;
+}
+
+@media screen and (min-width: 750px) {
+  .about-codes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .about-codes-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.about-code-card {
+  background: #ffffff !important;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  padding: 2.5rem 1.8rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+}
+
+.about-code-card:hover {
+  background: #ffffff !important;
+  border-color: rgba(0, 0, 0, 0.22);
+  transform: translateY(-4px);
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.07);
+}
+
+.about-code-num {
+  font-size: 0.85rem;
+  letter-spacing: 0.25em;
+  font-weight: 600;
+  color: #888888 !important;
+  margin-bottom: 1.2rem;
+  text-align: center;
+}
+
+.about-code-heading {
+  font-size: 1rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #070709 !important;
+  margin: 0 auto 1rem auto;
+  font-weight: 600;
+  text-align: center;
+}
+
+.about-code-divider {
+  width: 32px;
+  height: 1px;
+  background: rgba(0, 0, 0, 0.12);
+  margin: 0 auto 1.2rem auto;
+  transition: all 0.3s ease;
+}
+
+.about-code-card:hover .about-code-divider {
+  width: 50px;
+  background: #070709;
+}
+
+.about-code-text {
+  font-size: 0.88rem;
+  line-height: 1.8;
+  color: #555555 !important;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* 4. About Atelier Quote */
+.about-quote-section {
+  position: relative;
+  background-color: #ffffff !important;
+  color: #070709 !important;
+  overflow: hidden;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.about-quote-bg-watermark {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: clamp(3.5rem, 11vw, 13rem);
+  font-weight: 900;
+  letter-spacing: 0.25em;
+  color: rgba(0, 0, 0, 0.035) !important;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+}
+
+.about-quote-container {
+  position: relative;
+  z-index: 2;
+  max-width: 940px;
+  margin: 0 auto;
+}
+
+.about-quote-icon {
+  color: rgba(0, 0, 0, 0.3) !important;
+  margin-bottom: 2rem;
+}
+
+.about-quote-text {
+  font-size: clamp(1.4rem, 2.6vw, 2.4rem);
+  line-height: 1.6;
+  font-weight: 300;
+  font-style: italic;
+  letter-spacing: 0.04em;
+  color: #070709 !important;
+  margin: 0 0 2.5rem 0;
+}
+
+.about-quote-author {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.about-author-name {
+  font-size: 0.85rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #070709 !important;
+}
+
+.about-author-role {
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #777777 !important;
+}
+
+/* 5. About Runway Archive */
+.about-archive-section {
+  background-color: #ffffff !important;
+  color: #070709 !important;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.about-archive-header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 3.5rem;
+}
+
+@media screen and (min-width: 750px) {
+  .about-archive-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .about-archive-header-right {
+    max-width: 480px;
+  }
+}
+
+.about-archive-eyebrow {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: #777777 !important;
+  margin-bottom: 0.6rem;
+}
+
+.about-archive-title {
+  font-size: clamp(1.8rem, 3.2vw, 2.8rem);
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #070709 !important;
+  margin: 0;
+}
+
+.about-archive-lead {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: #555555 !important;
+  margin: 0;
+}
+
+.about-archive-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media screen and (min-width: 750px) {
+  .about-archive-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.about-archive-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background-color: #ffffff !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+}
+
+.about-archive-media {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+}
+
+.about-archive-card--standard .about-archive-media {
+  aspect-ratio: 4 / 5;
+}
+
+.about-archive-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 1s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.about-archive-card:hover .about-archive-img {
+  transform: scale(1.06);
+}
+
+.about-archive-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 60%, rgba(0, 0, 0, 0.35) 100%);
+  pointer-events: none;
+}
+
+.about-archive-caption {
+  padding: 1.5rem;
+  background: #ffffff !important;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.about-archive-tag {
+  display: block;
+  font-size: 0.65rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #777777 !important;
+  margin-bottom: 0.4rem;
+}
+
+.about-archive-name {
+  font-size: 0.95rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #070709 !important;
+  margin: 0 0 0.4rem 0;
+  font-weight: 600;
+}
+
+.about-archive-sub {
+  font-size: 0.82rem;
+  color: #666666 !important;
+  margin: 0;
+}
+
+/* 6. About Gateway CTA */
+.about-gateway-section {
+  background-color: #ffffff !important;
+  color: #070709 !important;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.about-gateway-card {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: clamp(3rem, 6vw, 5rem) clamp(2rem, 5vw, 4rem);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: #fafaf9 !important;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.05);
+}
+
+.about-gateway-eyebrow {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: #777777 !important;
+  margin-bottom: 1.2rem;
+}
+
+.about-gateway-title {
+  font-size: clamp(1.8rem, 3.4vw, 3rem);
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #070709 !important;
+  line-height: 1.25;
+  margin: 0 0 1.2rem 0;
+}
+
+.about-gateway-desc {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: #555555 !important;
+  max-width: 580px;
+  margin: 0 auto 2.5rem auto;
+}
+
+.about-gateway-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  justify-content: center;
+}
+
+.about-btn {
+  display: inline-block;
+  padding: 1rem 2.2rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.about-btn--primary {
+  background-color: #070709 !important;
+  color: #ffffff !important;
+  border: 1px solid #070709 !important;
+}
+
+.about-btn--primary:hover {
+  background-color: #2a2a30 !important;
+  border-color: #2a2a30 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.about-btn--outline {
+  background-color: transparent !important;
+  color: #070709 !important;
+  border: 1px solid #070709 !important;
+}
+
+.about-btn--outline:hover {
+  border-color: #070709 !important;
+  background-color: #070709 !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* ==========================================================================
+   GUCCI LUXURY FOCUS RESET - ELIMINATE CLUMSY KEYBOARD FOCUS BORDERS & RINGS
+   ========================================================================== */
+button:focus,
+button:focus-visible,
+summary:focus,
+summary:focus-visible,
+a:focus,
+a:focus-visible,
+[tabindex]:focus,
+[tabindex]:focus-visible,
+.gucci-header-sticky-wrapper *:focus,
+.gucci-header-sticky-wrapper *:focus-visible,
+.gucci-menu-btn:focus,
+.gucci-menu-btn:focus-visible,
+.gucci-menu-btn:active,
+.gucci-contact-btn:focus,
+.gucci-contact-btn:focus-visible,
+.gucci-icon-box:focus,
+.gucci-icon-box:focus-visible,
+.gucci-menu-close-btn:focus,
+.gucci-menu-close-btn:focus-visible,
+.gucci-menu-close-btn:active,
+.contact-drawer-close:focus,
+.contact-drawer-close:focus-visible,
+.drawer__close:focus,
+.drawer__close:focus-visible,
+.modal__close-button:focus,
+.modal__close-button:focus-visible,
+.menu-drawer__close-button:focus,
+.menu-drawer__close-button:focus-visible,
+dialog:focus,
+dialog:focus-visible,
+dialog *:focus,
+dialog *:focus-visible,
+.gucci-menu-drawer *:focus,
+.gucci-menu-drawer *:focus-visible {
+  outline: none !important;
+  outline-offset: 0 !important;
+  box-shadow: none !important;
+}
+
+/* ==========================================================================
+   BILLYUNAYR - Luxury Product Grid & Card Alignment Perfection
+   ========================================================================== */
+
+.product-grid .grid__item {
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.product-grid .card-wrapper {
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+  width: 100% !important;
+}
+
+.product-grid .card {
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+  width: 100% !important;
+  justify-content: flex-start !important;
+}
+
+.product-grid .card__inner {
+  width: 100% !important;
+  flex-shrink: 0 !important;
+  position: relative !important;
+  background-color: #f7f7f8 !important;
+  overflow: hidden !important;
+}
+
+.product-grid .card__media .media {
+  background-color: #f7f7f8 !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.product-grid .card__media .media img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center top !important;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s ease !important;
+}
+
+.product-grid .card-wrapper:hover .card__media .media img {
+  transform: scale(1.03) !important;
+}
+
+/* Hide any inner overlay information/heading on images */
+.product-grid .card__inner .card__content,
+.product-grid .card__inner .card__information,
+.product-grid .card__inner .card__heading,
+.card__inner .card__information,
+.card__inner .card__heading {
+  display: none !important;
+}
+
+.product-grid .card > .card__content {
+  display: flex !important;
+  flex-direction: column !important;
+  flex-grow: 1 !important;
+  padding: 14px 4px 6px 4px !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+.product-grid .card > .card__content .card__information {
+  display: flex !important;
+  flex-direction: column !important;
+  flex-grow: 1 !important;
+  padding: 0 !important;
+  width: 100% !important;
+}
+
+/* Symmetrical 2-Line Title Container across all products */
+.product-grid .card > .card__content .card__heading {
+  font-family: inherit !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  line-height: 1.4 !important;
+  min-height: 2.8em !important;
+  max-height: 2.8em !important;
+  display: -webkit-box !important;
+  -webkit-line-clamp: 2 !important;
+  -webkit-box-orient: vertical !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  margin: 0 0 8px 0 !important;
+  word-break: break-word !important;
+}
+
+.product-grid .card > .card__content .card__heading a {
+  color: #111111 !important;
+  text-decoration: none !important;
+  transition: opacity 0.2s ease !important;
+}
+
+.product-grid .card > .card__content .card__heading a:hover {
+  opacity: 0.65 !important;
+}
+
+/* Symmetrical Horizontal Price Baseline */
+.product-grid .card-information {
+  margin-top: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  padding: 0 !important;
+}
+
+.product-grid .price {
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.04em !important;
+  color: #555555 !important;
+  line-height: 1.2 !important;
+}
+
+.product-grid .price .price-item--regular {
+  color: #111111 !important;
+  font-weight: 500 !important;
+}
+
+.product-grid .price .price-item--sale {
+  color: #111111 !important;
+  font-weight: 600 !important;
+}
+
+.product-grid .price .price-item--last {
+  color: #888888 !important;
+  text-decoration: line-through !important;
+  font-size: 12px !important;
+  margin-right: 6px !important;
+}
+
+@media screen and (max-width: 749px) {
+  .product-grid .card__heading {
+    font-size: 11.5px !important;
+    min-height: 2.8em !important;
+    max-height: 2.8em !important;
+    line-height: 1.4 !important;
+    margin-bottom: 6px !important;
+  }
+  .product-grid .price {
+    font-size: 12px !important;
+  }
+}
+

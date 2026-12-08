@@ -1,0 +1,99 @@
+{%- comment -%}
+  Gucci Luxury Header Component for Dawn
+  - Desktop: Left (+ Contact Us), Center (BILLYUNAYR Logo), Right (Bag, Account, Search, MENU)
+  - Mobile: Left (BILLYUNAYR Logo), Right (4 Icons: Bag, Account, Search, Hamburger)
+{%- endcomment -%}
+
+<header class="gucci-header-content">
+  {%- comment -%} Desktop Left: + Contact Us {%- endcomment -%}
+  <div class="gucci-header-left">
+    <button
+      type="button"
+      class="gucci-contact-btn"
+      aria-haspopup="dialog"
+      aria-controls="gucci-contact-drawer"
+      onclick="openGucciDrawer('gucci-contact-drawer')"
+    >
+      + Contact Us
+    </button>
+  </div>
+
+  {%- comment -%} Center (Desktop) / Left (Mobile): Brand Logo {%- endcomment -%}
+  <div class="gucci-header-center">
+    <a href="{{ routes.root_url }}" class="gucci-brand-link" aria-label="BILLYUNAYR">
+      {%- if settings.logo != blank -%}
+        <img
+          src="{{ settings.logo | image_url: width: 300 }}"
+          alt="BILLYUNAYR"
+          class="gucci-brand-img"
+          style="max-height: 38px; width: auto;"
+        >
+      {%- else -%}
+        <span class="gucci-brand-text">
+          BILLYUNAYR
+        </span>
+      {%- endif -%}
+    </a>
+  </div>
+
+  {%- comment -%} Right Section: 4 Icons (Mobile & Desktop) {%- endcomment -%}
+  <div class="gucci-nav-actions">
+    {%- comment -%} 1. Shopping Bag {%- endcomment -%}
+    <a href="{{ routes.cart_url }}" class="gucci-icon-box" aria-label="Shopping Bag">
+      <span class="gucci-icon-inner relative inline-flex items-center justify-center">
+        {{- 'icon-cart.svg' | inline_asset_content -}}
+        {%- if cart.item_count > 0 -%}
+          <span class="gucci-cart-badge">
+            {{- cart.item_count -}}
+          </span>
+        {%- endif -%}
+      </span>
+    </a>
+
+    {%- comment -%} 2. Account {%- endcomment -%}
+    {%- if shop.customer_accounts_enabled -%}
+      <a href="{{ routes.account_url | default: '/account' }}" class="gucci-icon-box" aria-label="Account">
+        <span class="gucci-icon-inner inline-flex items-center justify-center">
+          {{- 'icon-account.svg' | inline_asset_content -}}
+        </span>
+      </a>
+    {%- else -%}
+      <a href="{{ routes.account_login_url | default: '/account/login' }}" class="gucci-icon-box" aria-label="Account">
+        <span class="gucci-icon-inner inline-flex items-center justify-center">
+          {{- 'icon-account.svg' | inline_asset_content -}}
+        </span>
+      </a>
+    {%- endif -%}
+
+    {%- comment -%} 3. Search {%- endcomment -%}
+    <button
+      type="button"
+      class="gucci-icon-box"
+      aria-label="Search"
+      aria-haspopup="dialog"
+      aria-controls="gucci-predictive-search"
+      onclick="openGucciDrawer('gucci-predictive-search')"
+    >
+      <span class="gucci-icon-inner inline-flex items-center justify-center">
+        {{- 'icon-search.svg' | inline_asset_content -}}
+      </span>
+    </button>
+
+    {%- comment -%} 4. Menu {%- endcomment -%}
+    <button
+      type="button"
+      class="gucci-menu-btn"
+      aria-label="Menu"
+      aria-haspopup="dialog"
+      aria-controls="gucci-menu-drawer"
+      onclick="openGucciDrawer('gucci-menu-drawer')"
+    >
+      <span class="gucci-icon-inner inline-flex items-center justify-center">
+        {{- 'icon-menu.svg' | inline_asset_content -}}
+      </span>
+      <span class="gucci-menu-text">
+        MENU
+      </span>
+    </button>
+  </div>
+</header>

@@ -1,0 +1,236 @@
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+<div class="gucci-featured-section gucci-featured-section--fullwidth section-{{ section.id }}-padding" id="GucciFeatured-{{ section.id }}">
+  <div class="gucci-featured-inner gucci-featured-inner--fullwidth">
+    
+    {%- comment -%} Header with Title & Slider Navigation Arrows {%- endcomment -%}
+    <div class="gucci-featured-header-row">
+      <div class="gucci-featured-header">
+        {%- if section.settings.title != blank -%}
+          <h2 class="gucci-featured-title">
+            {{ section.settings.title }}
+          </h2>
+        {%- endif -%}
+        {%- if section.settings.subtitle != blank -%}
+          <p class="gucci-featured-subtitle">{{ section.settings.subtitle }}</p>
+        {%- endif -%}
+      </div>
+
+      <div class="gucci-carousel-nav" aria-label="Carousel Navigation">
+        <button
+          type="button"
+          class="gucci-carousel-nav-btn gucci-carousel-prev"
+          aria-label="Previous Slide"
+          onclick="scrollGucciCarousel('{{ section.id }}', -1)"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <button
+          type="button"
+          class="gucci-carousel-nav-btn gucci-carousel-next"
+          aria-label="Next Slide"
+          onclick="scrollGucciCarousel('{{ section.id }}', 1)"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    {%- liquid
+      assign target_collection = section.settings.collection | default: collections['all']
+      assign products_limit = section.settings.products_to_show | default: 12
+    -%}
+
+    {%- comment -%} Full-Width Carousel Track {%- endcomment -%}
+    <div class="gucci-carousel-viewport">
+      <div class="gucci-carousel-track" id="GucciTrack-{{ section.id }}">
+        {%- if target_collection.products.size > 0 -%}
+          {%- for product in target_collection.products limit: products_limit -%}
+            {%- liquid
+              assign primary_image = product.featured_media.preview_image | default: product.featured_image
+              assign secondary_image = null
+              if product.media.size > 1
+                assign secondary_image = product.media[1].preview_image
+              elsif product.images.size > 1
+                assign secondary_image = product.images[1]
+              endif
+            -%}
+
+            <a href="{{ product.url }}" class="gucci-product-card gucci-carousel-card" aria-label="{{ product.title | escape }}">
+              <div class="gucci-product-media">
+                {%- if primary_image != blank -%}
+                  {{
+                    primary_image
+                    | image_url: width: 800
+                    | image_tag:
+                      loading: 'lazy',
+                      widths: '240, 360, 480, 600, 800',
+                      class: 'gucci-product-img-primary',
+                      alt: product.title
+                  }}
+                {%- else -%}
+                  {{ 'product-apparel-' | append: forloop.index | placeholder_svg_tag: 'placeholder-svg gucci-product-img-primary' }}
+                {%- endif -%}
+
+                {%- if secondary_image != blank -%}
+                  {{
+                    secondary_image
+                    | image_url: width: 800
+                    | image_tag:
+                      loading: 'lazy',
+                      widths: '240, 360, 480, 600, 800',
+                      class: 'gucci-product-img-secondary',
+                      alt: product.title
+                  }}
+                {%- endif -%}
+              </div>
+
+              <div class="gucci-product-info">
+                <h3 class="gucci-product-title">{{ product.title }}</h3>
+                <div class="gucci-product-price-box">
+                  {%- if product.compare_at_price > product.price -%}
+                    <span class="gucci-product-compare-price">{{ product.compare_at_price | money }}</span>
+                  {%- endif -%}
+                  <span class="gucci-product-price">{{ product.price | money }}</span>
+                </div>
+              </div>
+            </a>
+          {%- endfor -%}
+        {%- else -%}
+          {%- for i in (1..8) -%}
+            <div class="gucci-product-card gucci-carousel-card">
+              <div class="gucci-product-media">
+                {{ 'product-apparel-' | append: i | placeholder_svg_tag: 'placeholder-svg gucci-product-img-primary' }}
+              </div>
+              <div class="gucci-product-info">
+                <h3 class="gucci-product-title">Luxury Garment Item 0{{ i }}</h3>
+                <div class="gucci-product-price-box">
+                  <span class="gucci-product-price">$280.00</span>
+                </div>
+              </div>
+            </div>
+          {%- endfor -%}
+        {%- endif -%}
+      </div>
+    </div>
+
+    {%- if section.settings.show_view_all and target_collection.url != blank -%}
+      <div class="gucci-featured-footer">
+        <a href="{{ target_collection.url }}" class="gucci-featured-btn">
+          {{ section.settings.view_all_label | default: 'View All Pieces' }}
+        </a>
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+<script>
+  function scrollGucciCarousel(sectionId, direction) {
+    var track = document.getElementById('GucciTrack-' + sectionId);
+    if (!track) return;
+    
+    // Calculate scroll step based on single card width + gap
+    var card = track.querySelector('.gucci-carousel-card');
+    var scrollStep = 340;
+    if (card) {
+      scrollStep = card.offsetWidth + 24;
+    }
+    
+    track.scrollBy({
+      left: direction * scrollStep,
+      behavior: 'smooth'
+    });
+  }
+</script>
+
+{% schema %}
+{
+  "name": "Gucci Featured Products",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "title",
+      "default": "The Iconic Drop",
+      "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "default": "Curated Heavyweight Velour & Signature Silhouettes",
+      "label": "Subtitle"
+    },
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Collection"
+    },
+    {
+      "type": "range",
+      "id": "products_to_show",
+      "min": 4,
+      "max": 24,
+      "step": 2,
+      "default": 12,
+      "label": "Number of products in carousel"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_view_all",
+      "default": true,
+      "label": "Enable 'View all' button"
+    },
+    {
+      "type": "text",
+      "id": "view_all_label",
+      "default": "View All Pieces",
+      "label": "'View all' button label"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 140,
+      "step": 4,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 140,
+      "step": 4,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 96
+    }
+  ],
+  "presets": [
+    {
+      "name": "Gucci Featured Products"
+    }
+  ]
+}
+{% endschema %}

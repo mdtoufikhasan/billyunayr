@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "contact_maison": {
+      "type": "contact-maison",
+      "settings": {
+        "heading": "CONTACT US",
+        "description": "Our atelier advisors are available to assist with inquiries, order care, and private client services.",
+        "padding_top": 60,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "contact_maison"
+  ]
+}

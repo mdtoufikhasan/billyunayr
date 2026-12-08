@@ -1,0 +1,278 @@
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+{%- liquid
+  assign bg_class = 'gucci-craft-theme--dark'
+  if section.settings.color_theme == 'light'
+    assign bg_class = 'gucci-craft-theme--light'
+  endif
+
+  assign craft_image = section.settings.image | default: images['billyunayr-gallery-18.png'] | default: collections.all.products.first.featured_image
+-%}
+
+<div id="about" style="position: relative; top: -80px; visibility: hidden;"></div>
+<div class="gucci-craft-section {{ bg_class }} section-{{ section.id }}-padding" id="GucciCraft-{{ section.id }}">
+  <div class="gucci-craft-inner {% if section.settings.layout == 'image_right' %}gucci-craft-inner--reversed{% endif %}">
+    
+    {%- comment -%} Image Side {%- endcomment -%}
+    <div class="gucci-craft-media-wrap">
+      <div class="gucci-craft-media">
+        {%- if craft_image != blank -%}
+          {{
+            craft_image
+            | image_url: width: 1600
+            | image_tag:
+              loading: 'lazy',
+              widths: '360, 540, 720, 1080, 1400, 1600',
+              class: 'gucci-craft-img',
+              alt: section.settings.heading | default: 'BILLYUNAYR Craftsmanship'
+          }}
+        {%- else -%}
+          {{ 'collection-apparel-1' | placeholder_svg_tag: 'placeholder-svg gucci-craft-img' }}
+        {%- endif -%}
+
+        {%- if section.settings.image_caption != blank -%}
+          <div class="gucci-craft-badge">
+            <span>{{ section.settings.image_caption }}</span>
+          </div>
+        {%- endif -%}
+      </div>
+    </div>
+
+    {%- comment -%} Content & Storytelling Side {%- endcomment -%}
+    <div class="gucci-craft-content-wrap">
+      <div class="gucci-craft-content">
+        {%- if section.settings.eyebrow != blank -%}
+          <span class="gucci-craft-eyebrow">{{ section.settings.eyebrow }}</span>
+        {%- endif -%}
+
+        {%- if section.settings.heading != blank -%}
+          <h2 class="gucci-craft-heading">{{ section.settings.heading }}</h2>
+        {%- endif -%}
+
+        {%- if section.settings.quote != blank -%}
+          <blockquote class="gucci-craft-quote">
+            “{{ section.settings.quote }}”
+          </blockquote>
+        {%- endif -%}
+
+        {%- if section.settings.story_text != blank -%}
+          <div class="gucci-craft-story">
+            {{ section.settings.story_text }}
+          </div>
+        {%- endif -%}
+
+        {%- comment -%} Luxury Craftsmanship Pillars {%- endcomment -%}
+        <div class="gucci-craft-pillars">
+          <div class="gucci-craft-pillar">
+            <span class="gucci-pillar-num">01</span>
+            <div class="gucci-pillar-text">
+              <strong class="gucci-pillar-title">{{ section.settings.pillar_1_title | default: 'HEAVYWEIGHT VELOUR' }}</strong>
+              <p class="gucci-pillar-desc">{{ section.settings.pillar_1_desc | default: 'Dense custom-milled texture offering unmatched warmth and sensory depth.' }}</p>
+            </div>
+          </div>
+
+          <div class="gucci-craft-pillar">
+            <span class="gucci-pillar-num">02</span>
+            <div class="gucci-pillar-text">
+              <strong class="gucci-pillar-title">{{ section.settings.pillar_2_title | default: 'BESPOKE HARDWARE' }}</strong>
+              <p class="gucci-pillar-desc">{{ section.settings.pillar_2_desc | default: 'Solid polished metal zips and signature pulls crafted for lifetime durability.' }}</p>
+            </div>
+          </div>
+
+          <div class="gucci-craft-pillar">
+            <span class="gucci-pillar-num">03</span>
+            <div class="gucci-pillar-text">
+              <strong class="gucci-pillar-title">{{ section.settings.pillar_3_title | default: 'ARCHITECTURAL DRAPE' }}</strong>
+              <p class="gucci-pillar-desc">{{ section.settings.pillar_3_desc | default: 'Structured drop-shoulder tailoring designed for bold, effortless presence.' }}</p>
+            </div>
+          </div>
+        </div>
+
+        {%- if section.settings.button_label != blank -%}
+          <div class="gucci-craft-action">
+            <a href="{{ section.settings.button_link | default: routes.all_products_collection_url }}" class="gucci-craft-btn">
+              {{ section.settings.button_label }}
+            </a>
+          </div>
+        {%- endif -%}
+      </div>
+    </div>
+
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Gucci Craftsmanship Story",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "select",
+      "id": "color_theme",
+      "options": [
+        {
+          "value": "dark",
+          "label": "Dark Obsidian Velvet (Luxury)"
+        },
+        {
+          "value": "light",
+          "label": "Studio Clean (White)"
+        }
+      ],
+      "default": "dark",
+      "label": "Color scheme"
+    },
+    {
+      "type": "select",
+      "id": "layout",
+      "options": [
+        {
+          "value": "image_left",
+          "label": "Image on Left, Text on Right"
+        },
+        {
+          "value": "image_right",
+          "label": "Text on Left, Image on Right"
+        }
+      ],
+      "default": "image_left",
+      "label": "Desktop layout"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Craftsmanship detail image"
+    },
+    {
+      "type": "text",
+      "id": "image_caption",
+      "default": "FIG. 01 — SIGNATURE VELOUR HARDWARE",
+      "label": "Image corner badge label"
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "default": "THE HOUSE CODES",
+      "label": "Eyebrow"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "default": "FABRIC CRAFTSMANSHIP",
+      "label": "Heading"
+    },
+    {
+      "type": "textarea",
+      "id": "quote",
+      "default": "Engineered with custom-milled heavyweight velour, crafted for timeless presence.",
+      "label": "Manifesto quote"
+    },
+    {
+      "type": "richtext",
+      "id": "story_text",
+      "default": "<p>Every BILLYUNAYR piece begins with sensory weight. We source custom-milled velour and heavy fleece to create garments that feel as monumental as they look. Finished with custom metallic zips, reinforced tailoring, and hand-inspected details built to outlast seasons.</p>",
+      "label": "Story description"
+    },
+    {
+      "type": "header",
+      "content": "Craftsmanship Pillars"
+    },
+    {
+      "type": "text",
+      "id": "pillar_1_title",
+      "default": "HEAVYWEIGHT VELOUR",
+      "label": "Pillar 1 Title"
+    },
+    {
+      "type": "text",
+      "id": "pillar_1_desc",
+      "default": "Dense custom-milled texture offering unmatched warmth and sensory depth.",
+      "label": "Pillar 1 Description"
+    },
+    {
+      "type": "text",
+      "id": "pillar_2_title",
+      "default": "BESPOKE HARDWARE",
+      "label": "Pillar 2 Title"
+    },
+    {
+      "type": "text",
+      "id": "pillar_2_desc",
+      "default": "Solid polished metal zips and signature pulls crafted for lifetime durability.",
+      "label": "Pillar 2 Description"
+    },
+    {
+      "type": "text",
+      "id": "pillar_3_title",
+      "default": "ARCHITECTURAL DRAPE",
+      "label": "Pillar 3 Title"
+    },
+    {
+      "type": "text",
+      "id": "pillar_3_desc",
+      "default": "Structured drop-shoulder tailoring designed for bold, effortless presence.",
+      "label": "Pillar 3 Description"
+    },
+    {
+      "type": "header",
+      "content": "Call to action"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "default": "EXPLORE THE CAPSULE",
+      "label": "Button label"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 140,
+      "step": 4,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 96
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 140,
+      "step": 4,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 96
+    }
+  ],
+  "presets": [
+    {
+      "name": "Gucci Craftsmanship Story"
+    }
+  ]
+}
+{% endschema %}

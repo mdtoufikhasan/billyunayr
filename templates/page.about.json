@@ -1,0 +1,159 @@
+{
+  "sections": {
+    "hero": {
+      "type": "about-maison-hero",
+      "settings": {
+        "eyebrow": "THE MAISON // SINCE 2024",
+        "heading": "THE ARCHITECTURE OF BILLYUNAYR",
+        "subheading": "A study in sculptural silhouettes, heavyweight velour, and uncompromising craftsmanship. Designed for the modern luxury nomad.",
+        "overlay_opacity": 30,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "manifesto": {
+      "type": "about-maison-manifesto",
+      "settings": {
+        "eyebrow": "THE MANIFESTO",
+        "heading": "REDEFINING STREET LUXURY",
+        "paragraph_1": "Born from a desire to shatter conventional fast-fashion cycles, BILLYUNAYR emerged as a sanctuary for those who view garments as sculptural artifacts. We believe that true luxury is not defined by excess, but by intentional restraint, obsessive material development, and permanent architectural presence.",
+        "paragraph_2": "Each garment in our capsule drops is developed from the fiber upward. We commission proprietary mills to produce high-density 480 GSM velour, cast solid brass hardware, and refine our drop-shoulder tailoring to drape effortlessly across the human form.",
+        "stat_1_num": "480 GSM",
+        "stat_1_label": "Custom-Milled Velour",
+        "stat_2_num": "SOLID BRASS",
+        "stat_2_label": "Bespoke Engraved Hardware",
+        "stat_3_num": "LIMITED",
+        "stat_3_label": "Numbered Capsule Drops",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "house_codes": {
+      "type": "about-house-codes",
+      "blocks": {
+        "pillar_1": {
+          "type": "pillar",
+          "settings": {
+            "number": "01",
+            "heading": "HEAVYWEIGHT VELOUR",
+            "text": "Dense custom-milled 480GSM texture engineered with rich tactile depth, sensory warmth, and an imposing drape that holds its sculptural silhouette."
+          }
+        },
+        "pillar_2": {
+          "type": "pillar",
+          "settings": {
+            "number": "02",
+            "heading": "BESPOKE HARDWARE",
+            "text": "Every zipper, pull, and eyelet is forged from solid polished brass, electroplated with satin finish for lifetime permanence and smooth tactile engagement."
+          }
+        },
+        "pillar_3": {
+          "type": "pillar",
+          "settings": {
+            "number": "03",
+            "heading": "ARCHITECTURAL DRAPE",
+            "text": "Geometric drop-shoulder cuts, reinforced seams, and anatomical proportions designed to create an effortless high-fashion stance."
+          }
+        },
+        "pillar_4": {
+          "type": "pillar",
+          "settings": {
+            "number": "04",
+            "heading": "KEEPSAKE PACKAGING",
+            "text": "Arriving wrapped in bespoke matte obsidian paper, sealed with embossed house wax, and housed inside museum-grade storage boxes."
+          }
+        }
+      },
+      "block_order": [
+        "pillar_1",
+        "pillar_2",
+        "pillar_3",
+        "pillar_4"
+      ],
+      "settings": {
+        "eyebrow": "THE HOUSE CODES",
+        "title": "THE FOUR PILLARS OF CRAFT",
+        "description": "Every garment produced by our atelier is governed by strict sartorial principles, elevating modern streetwear into collectible haute couture.",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "quote": {
+      "type": "about-atelier-quote",
+      "settings": {
+        "quote_text": "We do not design for passing seasons or fleeting algorithms. We build architectural wardrobe relics engineered to stand with unwavering presence.",
+        "author_name": "THE BILLYUNAYR ATELIER",
+        "author_role": "CREATIVE DIRECTION & ARCHIVAL DESIGN",
+        "watermark": "BILLYUNAYR",
+        "padding_top": 120,
+        "padding_bottom": 120
+      }
+    },
+    "archive": {
+      "type": "about-runway-archive",
+      "blocks": {
+        "look_1": {
+          "type": "lookbook_item",
+          "settings": {
+            "card_size": "tall",
+            "tag": "SERIES 01 // LOOK 01",
+            "title": "THE ICONIC VELOUR DRAPE",
+            "subtitle": "Sculpted drop-shoulder silhouette"
+          }
+        },
+        "look_2": {
+          "type": "lookbook_item",
+          "settings": {
+            "card_size": "standard",
+            "tag": "DETAILS // 02",
+            "title": "PROPORTIONAL CARGO CUT",
+            "subtitle": "Tailored utilitarian movement"
+          }
+        },
+        "look_3": {
+          "type": "lookbook_item",
+          "settings": {
+            "card_size": "tall",
+            "tag": "ARCHIVE // 03",
+            "title": "MONOLITHIC ACCESSORIES",
+            "subtitle": "Tactile military canvas & brass hardware"
+          }
+        }
+      },
+      "block_order": [
+        "look_1",
+        "look_2",
+        "look_3"
+      ],
+      "settings": {
+        "eyebrow": "ARCHIVAL GALLERY",
+        "title": "VISUAL CHRONICLES",
+        "lead_text": "A retrospective look into our runway silhouettes, materiality studies, and atmospheric atelier moments.",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "gateway": {
+      "type": "about-gateway-cta",
+      "settings": {
+        "eyebrow": "THE CAPSULE IS LIVE",
+        "title": "ENTER THE WORLD OF BILLYUNAYR",
+        "desc": "Discover the latest limited-edition drop or connect with our private client concierge for bespoke inquiries.",
+        "btn_1_text": "DISCOVER THE DROP",
+        "btn_1_link": "/collections/capsule-drop",
+        "btn_2_text": "CONCIERGE & SUPPORT",
+        "btn_2_link": "/pages/contact",
+        "padding_top": 90,
+        "padding_bottom": 120
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "manifesto",
+    "house_codes",
+    "quote",
+    "archive",
+    "gateway"
+  ]
+}

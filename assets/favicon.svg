@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="goldAcc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5C158"/>
+      <stop offset="100%" stop-color="#B8860B"/>
+    </linearGradient>
+  </defs>
+  <!-- Luxury Deep Onyx Background with Squircle Curves -->
+  <rect width="512" height="512" rx="100" fill="#070709"/>
+  <!-- Gold Inset Rim -->
+  <rect x="8" y="8" width="496" height="496" rx="92" fill="none" stroke="url(#goldAcc)" stroke-width="3" stroke-opacity="0.35"/>
+  <!-- Architectural Maison 'B' -->
+  <path d="M 134 112 L 274 112 C 342 112 388 142 388 198 C 388 236 360 264 318 276 C 372 290 402 324 402 374 C 402 436 350 468 270 468 L 134 468 Z M 204 172 L 204 252 L 268 252 C 304 252 328 234 328 210 C 328 184 304 172 268 172 Z M 204 316 L 204 408 L 272 408 C 314 408 340 388 340 358 C 340 326 314 316 272 316 Z" fill="#FFFFFF"/>
+</svg>

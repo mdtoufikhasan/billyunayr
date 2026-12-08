@@ -1,0 +1,320 @@
+{{ 'gucci-styles.css' | asset_url | stylesheet_tag }}
+{% render 'gucci-footer', section: section %}
+
+{% schema %}
+{
+  "name": "t:sections.footer.name",
+  "blocks": [
+    {
+      "type": "@app"
+    },
+    {
+      "type": "link_list",
+      "name": "t:sections.footer.blocks.link_list.name",
+      "settings": [
+        {
+          "type": "inline_richtext",
+          "id": "heading",
+          "default": "t:sections.footer.blocks.link_list.settings.heading.default",
+          "label": "t:sections.footer.blocks.link_list.settings.heading.label"
+        },
+        {
+          "type": "link_list",
+          "id": "menu",
+          "default": "footer",
+          "label": "t:sections.footer.blocks.link_list.settings.menu.label"
+        }
+      ]
+    },
+    {
+      "type": "brand_information",
+      "name": "t:sections.footer.blocks.brand_information.name",
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": "t:sections.footer.blocks.brand_information.settings.paragraph.content"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_social",
+          "default": true,
+          "label": "t:sections.footer.blocks.brand_information.settings.show_social.label",
+          "info": "t:sections.footer.blocks.brand_information.settings.show_social.info"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "name": "t:sections.footer.blocks.text.name",
+      "settings": [
+        {
+          "type": "inline_richtext",
+          "id": "heading",
+          "default": "t:sections.footer.blocks.text.settings.heading.default",
+          "label": "t:sections.footer.blocks.text.settings.heading.label"
+        },
+        {
+          "type": "richtext",
+          "id": "subtext",
+          "default": "t:sections.footer.blocks.text.settings.subtext.default",
+          "label": "t:sections.footer.blocks.text.settings.subtext.label"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "name": "Image",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "range",
+          "id": "image_width",
+          "min": 50,
+          "max": 550,
+          "step": 5,
+          "unit": "px",
+          "label": "Width",
+          "default": 100
+        },
+        {
+          "type": "select",
+          "id": "alignment",
+          "label": "Alignment",
+          "options": [
+            {
+              "value": "",
+              "label": "Left"
+            },
+            {
+              "value": "center",
+              "label": "Center"
+            },
+            {
+              "value": "right",
+              "label": "Right"
+            }
+          ],
+          "default": "center"
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.colors.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "header",
+      "content": "Newsletter Settings"
+    },
+    {
+      "type": "checkbox",
+      "id": "newsletter_enable",
+      "default": true,
+      "label": "t:sections.footer.settings.newsletter_enable.label"
+    },
+    {
+      "type": "text",
+      "id": "newsletter_title",
+      "default": "SIGN UP FOR BILLYUNAYR UPDATES",
+      "label": "Newsletter Heading"
+    },
+    {
+      "type": "textarea",
+      "id": "newsletter_subtext",
+      "default": "By entering your email address below, you consent to receiving our newsletter with access to our latest collections, initiatives, and exclusive events.",
+      "label": "Newsletter Description"
+    },
+    {
+      "type": "header",
+      "content": "Store & Concierge (Column 4)"
+    },
+    {
+      "type": "text",
+      "id": "contact_heading",
+      "default": "STORE & CONCIERGE",
+      "label": "Column Heading"
+    },
+    {
+      "type": "text",
+      "id": "boutique_name",
+      "default": "BILLYUNAYR DIGITAL BOUTIQUES LLC",
+      "label": "Company / Boutique Name"
+    },
+    {
+      "type": "textarea",
+      "id": "boutique_address",
+      "default": "9620 South Las Vegas Boulevard\nE-4 #246, Las Vegas, NV 89123\nUnited States",
+      "label": "Store Address"
+    },
+    {
+      "type": "text",
+      "id": "phone_label",
+      "default": "Direct:",
+      "label": "Phone Label"
+    },
+    {
+      "type": "text",
+      "id": "phone_number",
+      "label": "Phone Number (Leave blank to hide)",
+      "info": "Leave empty to remove the phone number from the footer."
+    },
+    {
+      "type": "text",
+      "id": "concierge_label",
+      "default": "Concierge:",
+      "label": "Concierge Label"
+    },
+    {
+      "type": "text",
+      "id": "concierge_email",
+      "default": "Billyunayr@Billyunayr.com",
+      "label": "Concierge Email"
+    },
+    {
+      "type": "header",
+      "content": "Footer Column Headings"
+    },
+    {
+      "type": "text",
+      "id": "col_1_heading",
+      "default": "MAY WE HELP YOU?",
+      "label": "Column 1 Heading"
+    },
+    {
+      "type": "text",
+      "id": "col_2_heading",
+      "default": "THE COMPANY",
+      "label": "Column 2 Heading"
+    },
+    {
+      "type": "text",
+      "id": "col_3_heading",
+      "default": "COLLECTIONS",
+      "label": "Column 3 Heading"
+    },
+    {
+      "type": "header",
+      "content": "Bottom Bar & Watermark"
+    },
+    {
+      "type": "text",
+      "id": "watermark_text",
+      "default": "BILLYUNAYR",
+      "label": "Large Watermark Text"
+    },
+    {
+      "type": "text",
+      "id": "locale_text",
+      "default": "UNITED STATES / ENGLISH ($ USD)",
+      "label": "Region / Language Text"
+    },
+    {
+      "type": "text",
+      "id": "copyright_text",
+      "default": "BILLYUNAYR DIGITAL BOUTIQUES LLC. ALL RIGHTS RESERVED.",
+      "label": "Copyright Text"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.footer.settings.header__9.content"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_follow_on_shop",
+      "default": true,
+      "label": "t:sections.footer.settings.enable_follow_on_shop.label",
+      "info": "t:sections.footer.settings.enable_follow_on_shop.info"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_social",
+      "default": true,
+      "label": "t:sections.footer.settings.show_social.label",
+      "info": "t:sections.footer.settings.show_social.info"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_country_selector",
+      "default": true,
+      "label": "t:sections.footer.settings.enable_country_selector.label",
+      "info": "t:sections.footer.settings.enable_country_selector.info"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_language_selector",
+      "default": true,
+      "label": "t:sections.footer.settings.enable_language_selector.label",
+      "info": "t:sections.footer.settings.enable_language_selector.info"
+    },
+    {
+      "type": "checkbox",
+      "id": "payment_enable",
+      "default": true,
+      "label": "t:sections.footer.settings.payment_enable.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_policy",
+      "default": true,
+      "label": "t:sections.footer.settings.show_policy.label",
+      "info": "t:sections.footer.settings.show_policy.info"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.spacing"
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.footer.settings.margin_top.label",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    }
+  ],
+  "default": {
+    "blocks": [
+      {
+        "type": "link_list"
+      },
+      {
+        "type": "text"
+      }
+    ]
+  }
+}
+{% endschema %}

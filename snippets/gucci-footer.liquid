@@ -1,0 +1,237 @@
+{%- comment -%}
+  Gucci Pure Black Luxury Footer Component for Dawn
+  - Deep black background #070709
+  - Editable via Shopify Theme Editor (Footer section settings)
+  - Newsletter Subscription
+  - 4-Column Navigation
+  - Store & Concierge settings (optional phone, editable email/address)
+  - Watermark & Bottom Bar
+{%- endcomment -%}
+
+{%- liquid
+  assign show_newsletter = true
+  if section.settings.newsletter_enable == false
+    assign show_newsletter = false
+  endif
+  assign newsletter_title = section.settings.newsletter_title | default: 'SIGN UP FOR BILLYUNAYR UPDATES'
+  assign newsletter_subtext = section.settings.newsletter_subtext | default: 'By entering your email address below, you consent to receiving our newsletter with access to our latest collections, initiatives, and exclusive events.'
+
+  assign col_1_heading = section.settings.col_1_heading | default: 'MAY WE HELP YOU?'
+  assign col_2_heading = section.settings.col_2_heading | default: 'THE COMPANY'
+  assign col_3_heading = section.settings.col_3_heading | default: 'COLLECTIONS'
+
+  assign contact_heading = section.settings.contact_heading | default: 'STORE & CONCIERGE'
+  assign boutique_name = section.settings.boutique_name | default: 'BILLYUNAYR DIGITAL BOUTIQUES LLC'
+  assign boutique_address = section.settings.boutique_address
+  if boutique_address == blank
+    assign boutique_address = "9620 South Las Vegas Boulevard\nE-4 #246, Las Vegas, NV 89123\nUnited States"
+  endif
+  assign phone_label = section.settings.phone_label | default: 'Direct:'
+  assign phone_number = section.settings.phone_number
+  assign concierge_label = section.settings.concierge_label | default: 'Concierge:'
+  assign concierge_email = section.settings.concierge_email | default: 'Billyunayr@Billyunayr.com'
+
+  assign watermark_text = section.settings.watermark_text | default: 'BILLYUNAYR'
+  assign wm_chars = watermark_text | split: ''
+  assign locale_text = section.settings.locale_text | default: 'UNITED STATES / ENGLISH ($ USD)'
+  assign copyright_text = section.settings.copyright_text | default: 'BILLYUNAYR DIGITAL BOUTIQUES LLC. ALL RIGHTS RESERVED.'
+
+  assign show_policy = true
+  if section.settings.show_policy == false
+    assign show_policy = false
+  endif
+-%}
+
+<footer class="gucci-footer-wrapper">
+  <div class="gucci-footer-inner">
+    {%- comment -%} Newsletter Section {%- endcomment -%}
+    {%- if show_newsletter -%}
+      <div class="gucci-footer-newsletter">
+        {%- if newsletter_title != blank -%}
+          <h3 class="gucci-footer-news-title">{{ newsletter_title | escape }}</h3>
+        {%- endif -%}
+        {%- if newsletter_subtext != blank -%}
+          <p class="gucci-footer-news-sub">
+            {{ newsletter_subtext | escape }}
+          </p>
+        {%- endif -%}
+        {% form 'customer', id: 'gucci-newsletter-form', class: 'gucci-footer-form' %}
+          <input type="hidden" name="contact[tags]" value="newsletter">
+          <input
+            type="email"
+            name="contact[email]"
+            class="gucci-footer-input"
+            value="{{ form.email }}"
+            placeholder="E-MAIL ADDRESS"
+            aria-label="E-mail Address"
+            autocomplete="email"
+            style="outline: none !important; box-shadow: none !important; border: none !important;"
+            required
+          >
+          <button type="submit" class="gucci-footer-submit" aria-label="Subscribe" style="outline: none !important; box-shadow: none !important; border: none !important;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" style="width: 16px; height: 16px;">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </button>
+        {% endform %}
+        {% if form.posted_successfully? %}
+          <p class="gucci-footer-news-sub" style="color: #22c55e; margin-top: 10px; font-weight: 500;">
+            Thank you for subscribing to BILLYUNAYR updates.
+          </p>
+        {% endif %}
+      </div>
+    {%- endif -%}
+
+    {%- comment -%} 4-Column Navigation Grid {%- endcomment -%}
+    <div class="gucci-footer-grid">
+      <!-- Col 1: MAY WE HELP YOU? -->
+      <div class="gucci-footer-col">
+        <h4 class="gucci-footer-heading">{{ col_1_heading | escape }}</h4>
+        <ul class="gucci-footer-links" role="list">
+          {%- if section.settings.col_1_menu != blank and section.settings.col_1_menu.links.size > 0 -%}
+            {%- for link in section.settings.col_1_menu.links -%}
+              <li>
+                <a href="{{ link.url }}" class="gucci-footer-link">{{ link.title | escape }}</a>
+              </li>
+            {%- endfor -%}
+          {%- else -%}
+            <li>
+              <a href="javascript:void(0)" onclick="openGucciDrawer('gucci-contact-drawer')" class="gucci-footer-link">Contact Us</a>
+            </li>
+            <li>
+              <a href="/policies/shipping-policy" class="gucci-footer-link">Shipping & Delivery</a>
+            </li>
+            <li>
+              <a href="/policies/refund-policy" class="gucci-footer-link">Returns & Exchanges</a>
+            </li>
+          {%- endif -%}
+        </ul>
+      </div>
+
+      <!-- Col 2: THE COMPANY -->
+      <div class="gucci-footer-col">
+        <h4 class="gucci-footer-heading">{{ col_2_heading | escape }}</h4>
+        <ul class="gucci-footer-links" role="list">
+          {%- if section.settings.col_2_menu != blank and section.settings.col_2_menu.links.size > 0 -%}
+            {%- for link in section.settings.col_2_menu.links -%}
+              <li>
+                <a href="{{ link.url }}" class="gucci-footer-link">{{ link.title | escape }}</a>
+              </li>
+            {%- endfor -%}
+          {%- else -%}
+            <li>
+              <a href="/pages/ordertracking?view=about" class="gucci-footer-link">About BILLYUNAYR</a>
+            </li>
+            <li>
+              <a href="/pages/ordertracking?view=about#AboutCodes" class="gucci-footer-link">House Codes & Heritage</a>
+            </li>
+            <li>
+              <a href="/policies/terms-of-service" class="gucci-footer-link">Terms & Conditions</a>
+            </li>
+            <li>
+              <a href="/policies/privacy-policy" class="gucci-footer-link">Privacy Policy</a>
+            </li>
+            <li>
+              <a href="/pages/ordertracking?view=contact" class="gucci-footer-link">Careers & Press</a>
+            </li>
+          {%- endif -%}
+        </ul>
+      </div>
+
+      <!-- Col 3: COLLECTIONS -->
+      <div class="gucci-footer-col">
+        <h4 class="gucci-footer-heading">{{ col_3_heading | escape }}</h4>
+        <ul class="gucci-footer-links" role="list">
+          {%- if section.settings.col_3_menu != blank and section.settings.col_3_menu.links.size > 0 -%}
+            {%- for link in section.settings.col_3_menu.links -%}
+              <li>
+                <a href="{{ link.url }}" class="gucci-footer-link">{{ link.title | escape }}</a>
+              </li>
+            {%- endfor -%}
+          {%- else -%}
+            <li>
+              <a href="{{ routes.collections_url }}/capsule-drop" class="gucci-footer-link">The Capsule Drop</a>
+            </li>
+            <li>
+              <a href="{{ routes.collections_url }}/best-sellers" class="gucci-footer-link">Best Sellers</a>
+            </li>
+            <li>
+              <a href="{{ routes.collections_url }}/velour" class="gucci-footer-link">Velour Collection</a>
+            </li>
+            <li>
+              <a href="{{ routes.collections_url }}/mens" class="gucci-footer-link">Men's Apparel</a>
+            </li>
+            <li>
+              <a href="{{ routes.collections_url }}/mens-bottoms" class="gucci-footer-link">Pants & Bottoms</a>
+            </li>
+          {%- endif -%}
+        </ul>
+      </div>
+
+      <!-- Col 4: STORE & CONCIERGE -->
+      <div class="gucci-footer-col gucci-footer-col--contact">
+        <h4 class="gucci-footer-heading">{{ contact_heading | escape }}</h4>
+        <div class="gucci-footer-contact-info">
+          {%- if boutique_name != blank -%}
+            <p class="gucci-footer-boutique-title">{{ boutique_name | escape }}</p>
+          {%- endif -%}
+          {%- if boutique_address != blank -%}
+            <p>{{ boutique_address | newline_to_br }}</p>
+          {%- endif -%}
+          {%- if phone_number != blank -%}
+            <p>
+              {%- if phone_label != blank -%}
+                <strong class="gucci-footer-label">{{ phone_label | escape }}</strong>
+              {%- endif -%}
+              <a href="tel:{{ phone_number | remove: '(' | remove: ')' | remove: ' ' | remove: '-' }}" class="gucci-footer-simple-val">{{ phone_number | escape }}</a>
+            </p>
+          {%- endif -%}
+          {%- if concierge_email != blank -%}
+            <p>
+              {%- if concierge_label != blank -%}
+                <strong class="gucci-footer-label">{{ concierge_label | escape }}</strong>
+              {%- endif -%}
+              <a href="mailto:{{ concierge_email | escape }}" class="gucci-footer-simple-val">{{ concierge_email | escape }}</a>
+            </p>
+          {%- endif -%}
+        </div>
+      </div>
+
+      <!-- Brand Logo / Watermark in marked area below Cols 1-3 -->
+      {%- if watermark_text != blank -%}
+        <div class="gucci-footer-watermark" aria-hidden="true">
+          {%- for ch in wm_chars -%}
+            <span>{{ ch | escape }}</span>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+    </div>
+
+    {%- comment -%} Bottom Sub-Footer Bar {%- endcomment -%}
+    <div class="gucci-footer-bottom">
+      <div class="gucci-footer-bottom-left">
+        {%- if locale_text != blank -%}
+          <span style="display: inline-flex; align-items: center; gap: 6px;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" style="width: 14px; height: 14px;">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 2a14.5 14.5 0 0 0 0 20M12 2a14.5 14.5 0 0 1 0 20M2 12h20"/>
+            </svg>
+            {{ locale_text | escape }}
+          </span>
+        {%- endif -%}
+      </div>
+      <div class="gucci-footer-bottom-right">
+        {%- if copyright_text != blank -%}
+          <span>&copy; {{ 'now' | date: '%Y' }} {{ copyright_text | escape }}</span>
+        {%- endif -%}
+        {%- if show_policy -%}
+          {%- for policy in shop.policies -%}
+            {%- if policy != blank -%}
+              <a href="{{ policy.url }}" class="gucci-footer-bottom-link">{{ policy.title | escape }}</a>
+            {%- endif -%}
+          {%- endfor -%}
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+</footer>

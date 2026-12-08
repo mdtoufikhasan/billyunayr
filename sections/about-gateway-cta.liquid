@@ -1,0 +1,111 @@
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+<section class="about-gateway-section section-{{ section.id }}-padding" id="AboutGateway-{{ section.id }}">
+  <div class="page-width">
+    <div class="about-gateway-card text-center">
+      <span class="about-gateway-eyebrow">{{ section.settings.eyebrow | escape }}</span>
+      <h2 class="about-gateway-title">{{ section.settings.title | escape }}</h2>
+      <p class="about-gateway-desc">{{ section.settings.desc }}</p>
+
+      <div class="about-gateway-actions">
+        {%- if section.settings.btn_1_text != blank -%}
+          <a href="{{ section.settings.btn_1_link | default: '/collections/capsule-drop' }}" class="about-btn about-btn--primary">
+            {{ section.settings.btn_1_text | escape }}
+          </a>
+        {%- endif -%}
+        {%- if section.settings.btn_2_text != blank -%}
+          <a href="{{ section.settings.btn_2_link | default: '/pages/ordertracking?view=contact' }}" class="about-btn about-btn--outline">
+            {{ section.settings.btn_2_text | escape }}
+          </a>
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "About Gateway CTA",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "THE COLLECTION IS LIVE"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "ENTER THE WORLD OF BILLYUNAYR"
+    },
+    {
+      "type": "textarea",
+      "id": "desc",
+      "label": "Description",
+      "default": "Discover the latest limited-edition drop or connect with our private client concierge for bespoke assistance."
+    },
+    {
+      "type": "text",
+      "id": "btn_1_text",
+      "label": "Primary Button Text",
+      "default": "DISCOVER THE DROP"
+    },
+    {
+      "type": "url",
+      "id": "btn_1_link",
+      "label": "Primary Button Link"
+    },
+    {
+      "type": "text",
+      "id": "btn_2_text",
+      "label": "Secondary Button Text",
+      "default": "CONCIERGE & SUPPORT"
+    },
+    {
+      "type": "url",
+      "id": "btn_2_link",
+      "label": "Secondary Button Link"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 40,
+      "max": 140,
+      "step": 10,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 40,
+      "max": 140,
+      "step": 10,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 120
+    }
+  ],
+  "presets": [
+    {
+      "name": "About Gateway CTA"
+    }
+  ]
+}
+{% endschema %}

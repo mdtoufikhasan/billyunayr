@@ -1,0 +1,281 @@
+{%- comment -%}
+  Gucci Drawers: Contact Us Drawer, Mobile Nav Drawer, and Predictive Search Flyout
+  Customized specifically for Billyunayr Store with Smooth Luxury Transitions
+{%- endcomment -%}
+
+{%- comment -%} === 1. GUCCI CONTACT DRAWER === {%- endcomment -%}
+<dialog id="gucci-contact-drawer" class="gucci-contact-dialog" aria-labelledby="contact-drawer-title">
+  <div class="contact-drawer-header">
+    <h2 id="contact-drawer-title" class="contact-drawer-heading">
+      CONTACT US
+    </h2>
+    <button type="button" class="contact-drawer-close" aria-label="Close" onclick="closeGucciDrawer('gucci-contact-drawer')">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+
+  <div class="contact-drawer-body">
+    <div class="contact-item">
+      <span class="contact-label">Phone Number / Direct Line</span>
+      <a href="tel:7027172255" class="contact-link">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" style="width: 16px; height: 16px;">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        <span class="font-medium tracking-wide">(702) 717-2255</span>
+      </a>
+    </div>
+
+    <div class="contact-item">
+      <span class="contact-label">Client Concierge Email</span>
+      <a href="mailto:artworkforshirts@gmail.com" class="contact-link">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" style="width: 16px; height: 16px;">
+          <rect width="20" height="16" x="2" y="4" rx="2"/>
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+        </svg>
+        <span class="font-medium">artworkforshirts@gmail.com</span>
+      </a>
+    </div>
+
+    <div class="contact-item">
+      <span class="contact-label">Digital Boutiques & Headquarters</span>
+      <p class="contact-val">
+        BILLYUNAYR DIGITAL BOUTIQUES LLC<br>
+        9620 South Las Vegas Boulevard<br>
+        E-4 #246, Las Vegas, NV 89123<br>
+        United States
+      </p>
+    </div>
+
+    <div class="contact-item">
+      <span class="contact-label">Client Services Hours</span>
+      <p class="contact-val" style="color: #666; font-size: 13px;">
+        Monday &ndash; Friday: 9:00 AM &ndash; 6:00 PM PST<br>
+        Saturday: 10:00 AM &ndash; 4:00 PM PST<br>
+        Sunday: Closed
+      </p>
+    </div>
+  </div>
+</dialog>
+
+{%- comment -%} === 2. GUCCI MOBILE MENU DRAWER (Home, About us, All Collection, Contact us) === {%- endcomment -%}
+<dialog id="gucci-menu-drawer" class="gucci-contact-dialog" aria-labelledby="menu-drawer-title">
+  <div class="gucci-menu-drawer-inner">
+    <button type="button" class="gucci-menu-close-btn" aria-label="Close menu" onclick="closeGucciDrawer('gucci-menu-drawer')">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 14px; height: 14px;">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+
+    <nav class="gucci-menu-nav-list" role="navigation">
+      <!-- 1. Home -->
+      <a href="{{ routes.root_url }}" onclick="closeGucciDrawer('gucci-menu-drawer')" class="gucci-menu-main-link">Home</a>
+
+      <!-- 2. About us -->
+      <a href="/pages/ordertracking?view=about" onclick="closeGucciDrawer('gucci-menu-drawer')" class="gucci-menu-main-link">About us</a>
+
+      <!-- 3. All Collection (With website collections under it) -->
+      <details class="gucci-menu-accordion" open>
+        <summary class="gucci-menu-accordion-summary">
+          <span>All Collection</span>
+          <svg class="gucci-menu-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="m6 9 6 6 6-6"/>
+          </svg>
+        </summary>
+        <div class="gucci-menu-sub-list">
+          <a href="{{ routes.collections_url }}/capsule-drop" class="gucci-menu-sub-item">The Capsule Drop</a>
+          <a href="{{ routes.collections_url }}/best-sellers" class="gucci-menu-sub-item">Best Sellers</a>
+          <a href="{{ routes.collections_url }}/velour" class="gucci-menu-sub-item">Velour Collection</a>
+          <a href="{{ routes.collections_url }}/mens" class="gucci-menu-sub-item">Men's Apparel</a>
+          <a href="{{ routes.collections_url }}/track-suits" class="gucci-menu-sub-item">Tracksuits & Sets</a>
+          <a href="{{ routes.collections_url }}/mens-bottoms" class="gucci-menu-sub-item">Pants & Bottoms</a>
+          <a href="{{ routes.collections_url }}/hoodies" class="gucci-menu-sub-item">Hoodies</a>
+          <a href="{{ routes.collections_url }}/t-shirts" class="gucci-menu-sub-item">T-Shirts</a>
+          {%- for collection in collections -%}
+            {%- if collection.all_products_count > 0 -%}
+              {%- unless collection.handle == 'frontpage' or collection.handle == 'capsule-drop' or collection.handle == 'best-sellers' or collection.handle == 'velour' or collection.handle == 'mens' or collection.handle == 'track-suits' or collection.handle == 'mens-bottoms' or collection.handle == 'hoodies' or collection.handle == 't-shirts' or collection.handle == 'all' or collection.handle == 'shop-all' -%}
+                <a href="{{ collection.url }}" class="gucci-menu-sub-item">{{ collection.title }}</a>
+              {%- endunless -%}
+            {%- endif -%}
+          {%- endfor -%}
+          <a href="{{ routes.all_products_collection_url }}" class="gucci-menu-sub-item gucci-menu-highlight">View All Products</a>
+        </div>
+      </details>
+
+      <!-- 4. Contact us -->
+      <a href="/pages/ordertracking?view=contact" onclick="closeGucciDrawer('gucci-menu-drawer')" class="gucci-menu-main-link">Contact us</a>
+    </nav>
+
+    <!-- Bottom Secondary Section -->
+    <div class="gucci-menu-bottom-section">
+      {%- if shop.customer_accounts_enabled -%}
+        <a href="{{ routes.account_url | default: '/account' }}" class="gucci-menu-secondary-link">Sign In / Account</a>
+      {%- else -%}
+        <a href="{{ routes.account_login_url | default: '/account/login' }}" class="gucci-menu-secondary-link">Sign In</a>
+      {%- endif -%}
+    </div>
+  </div>
+</dialog>
+
+{%- comment -%} === 3. GUCCI FULL-SCREEN SEARCH FLYOUT === {%- endcomment -%}
+<dialog id="gucci-predictive-search" class="gucci-search-dialog" aria-modal="true" aria-label="Search">
+  <div class="gucci-search-wrapper">
+    {%- comment -%} Top Bar: Centered Logo + Close Link {%- endcomment -%}
+    <div class="gucci-search-topbar">
+      <div style="width: 60px;"></div>
+      <a href="{{ routes.root_url }}" class="gucci-search-logo">
+        <span>BILLYUNAYR</span>
+      </a>
+      <button type="button" class="gucci-search-close-btn" aria-label="Close search" onclick="closeGucciDrawer('gucci-predictive-search')">
+        Close
+      </button>
+    </div>
+
+    <div class="gucci-search-content-grid">
+      {%- comment -%} Left Column: Billyunayr Store Navigation Links {%- endcomment -%}
+      <div class="gucci-search-nav-col">
+        <div class="gucci-search-nav-group">
+          <span class="gucci-search-nav-header">COLLECTIONS</span>
+          <div class="gucci-search-nav-links">
+            <a href="{{ routes.collections_url }}/capsule-drop" class="gucci-search-nav-link">The Capsule Drop</a>
+            <a href="{{ routes.collections_url }}/best-sellers" class="gucci-search-nav-link">Best Sellers</a>
+            <a href="{{ routes.collections_url }}/velour" class="gucci-search-nav-link">Velour Collection</a>
+            <a href="{{ routes.collections_url }}/mens" class="gucci-search-nav-link">Men's Apparel</a>
+            <a href="{{ routes.collections_url }}/track-suits" class="gucci-search-nav-link">Tracksuits & Sets</a>
+            <a href="{{ routes.collections_url }}/mens-bottoms" class="gucci-search-nav-link">Pants & Bottoms</a>
+            <a href="{{ routes.all_products_collection_url }}" class="gucci-search-nav-link" style="font-weight: 600;">View All Products</a>
+          </div>
+        </div>
+
+        <div class="gucci-search-nav-group" style="margin-top: 36px;">
+          <span class="gucci-search-nav-header">CLIENT SERVICES</span>
+          <div class="gucci-search-nav-links">
+            <a href="/pages/ordertracking?view=contact" class="gucci-search-nav-link">Contact Us</a>
+            <a href="/pages/ordertracking" class="gucci-search-nav-link">Track Your Order</a>
+            <a href="/policies/shipping-policy" class="gucci-search-nav-link">Shipping & Delivery</a>
+            <a href="/policies/refund-policy" class="gucci-search-nav-link">Returns & Exchanges</a>
+            <a href="/pages/ordertracking?view=about" class="gucci-search-nav-link">About BILLYUNAYR</a>
+          </div>
+        </div>
+      </div>
+
+      {%- comment -%} Right Column: Search Input Bar + Trending + MOST COVETED Grid {%- endcomment -%}
+      <div class="gucci-search-main-col">
+        <div class="gucci-search-form-container">
+          <form action="{{ routes.search_url }}" method="get" role="search" class="gucci-search-form">
+            <input type="hidden" name="options[prefix]" value="last">
+            <label for="gucci-search-input-field" class="gucci-search-for-label">Search for:</label>
+            <div class="gucci-search-input-wrapper">
+              <input
+                id="gucci-search-input-field"
+                type="search"
+                name="q"
+                class="gucci-search-native-input"
+                placeholder=""
+                aria-label="Search"
+                autocomplete="off"
+                autofocus
+              >
+            </div>
+          </form>
+
+          <div class="gucci-search-trending-row">
+            <span class="gucci-search-trending-label">Trending Searches</span>
+            <a href="{{ routes.search_url }}?q=The+Capsule+Drop" class="gucci-search-trending-link">The Capsule Drop</a>
+            <a href="{{ routes.search_url }}?q=Velour" class="gucci-search-trending-link">Velour Collection</a>
+            <a href="{{ routes.search_url }}?q=Tracksuits" class="gucci-search-trending-link">Tracksuits</a>
+            <a href="{{ routes.search_url }}?q=Hoodie" class="gucci-search-trending-link">Hoodies</a>
+            <a href="{{ routes.search_url }}?q=Tee" class="gucci-search-trending-link">Tees</a>
+          </div>
+        </div>
+
+        <div class="gucci-coveted-section">
+          <span class="gucci-coveted-heading">MOST COVETED</span>
+          <div class="gucci-coveted-products-grid">
+            {%- for product in collections.all.products limit: 3 -%}
+              <a href="{{ product.url }}" class="gucci-coveted-item">
+                <span class="gucci-coveted-badge">
+                  {%- if forloop.first -%}LIMITED DROP{%- elsif forloop.last -%}BEST SELLER{%- else -%}NEW ARRIVAL{%- endif -%}
+                </span>
+                <div class="gucci-coveted-image-box">
+                  {%- if product.featured_image -%}
+                    <img src="{{ product.featured_image | image_url: width: 600 }}" alt="{{ product.title | escape }}" loading="lazy">
+                  {%- endif -%}
+                </div>
+                <span class="gucci-coveted-name">{{ product.title | escape }}</span>
+                <span class="gucci-coveted-cost">{{ product.price | money }}</span>
+              </a>
+            {%- endfor -%}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<script>
+  (function() {
+    window.openGucciDrawer = function(id) {
+      var dlg = document.getElementById(id);
+      if (!dlg) return;
+      dlg.classList.remove('is-closing');
+      if (!dlg.open) {
+        dlg.showModal();
+      }
+      requestAnimationFrame(function() {
+        dlg.classList.add('is-open');
+      });
+    };
+
+    window.closeGucciDrawer = function(id) {
+      var dlg = document.getElementById(id);
+      if (!dlg || !dlg.open) return;
+      dlg.classList.remove('is-open');
+      dlg.classList.add('is-closing');
+      setTimeout(function() {
+        dlg.close();
+        dlg.classList.remove('is-closing');
+      }, 340);
+    };
+
+    document.addEventListener('DOMContentLoaded', function() {
+      ['gucci-menu-drawer', 'gucci-contact-drawer', 'gucci-predictive-search'].forEach(function(id) {
+        var dlg = document.getElementById(id);
+        if (!dlg) return;
+        dlg.addEventListener('click', function(e) {
+          if (e.target === dlg) {
+            closeGucciDrawer(id);
+          }
+        });
+        dlg.addEventListener('cancel', function(e) {
+          e.preventDefault();
+          closeGucciDrawer(id);
+        });
+
+        // Automatically close drawer when any navigation link inside is clicked
+        var navLinks = dlg.querySelectorAll('a[href]');
+        navLinks.forEach(function(link) {
+          link.addEventListener('click', function() {
+            closeGucciDrawer(id);
+          });
+        });
+      });
+    });
+
+    // Ensure all drawers are closed on page load and pageshow (bfcache navigation)
+    window.addEventListener('pageshow', function() {
+      ['gucci-menu-drawer', 'gucci-contact-drawer', 'gucci-predictive-search'].forEach(function(id) {
+        var dlg = document.getElementById(id);
+        if (dlg) {
+          dlg.classList.remove('is-open', 'is-closing');
+          if (dlg.open) {
+            dlg.close();
+          }
+        }
+      });
+    });
+  })();
+</script>

@@ -1,0 +1,161 @@
+{
+  "sections": {
+    "image_banner": {
+      "type": "image-banner",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Quiet money. Heavy fleece.",
+            "heading_size": "h0"
+          }
+        },
+        "button": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Shop the capsule",
+            "button_link_1": "shopify://collections/capsule-drop",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "button"
+      ],
+      "settings": {
+        "image_overlay_opacity": 40,
+        "image_height": "large",
+        "desktop_content_position": "bottom-center",
+        "show_text_box": false,
+        "image_behavior": "none",
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
+      }
+    },
+    "gucci_category_spotlight": {
+      "type": "gucci-category-spotlight",
+      "blocks": {
+        "item_1": {
+          "type": "category_item",
+          "settings": {
+            "title": "Velour Collection",
+            "url": "/collections/velour"
+          }
+        },
+        "item_2": {
+          "type": "category_item",
+          "settings": {
+            "title": "Heavy Fleece Hoodies",
+            "url": "/collections/hoodies"
+          }
+        },
+        "item_3": {
+          "type": "category_item",
+          "settings": {
+            "title": "The Capsule Drop",
+            "url": "/collections/capsule-drop"
+          }
+        },
+        "item_4": {
+          "type": "category_item",
+          "settings": {
+            "title": "Pants & Bottoms",
+            "url": "/collections/mens-bottoms"
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4"
+      ],
+      "settings": {
+        "title": "Shop By Category",
+        "subtitle": "",
+        "padding_top": 88,
+        "padding_bottom": 88
+      }
+    },
+    "gucci_featured_products": {
+      "type": "gucci-featured-products",
+      "settings": {
+        "title": "The Iconic Drop",
+        "subtitle": "Curated Heavyweight Velour & Signature Silhouettes",
+        "collection": "all",
+        "products_to_show": 8,
+        "show_view_all": true,
+        "view_all_label": "View All Pieces",
+        "padding_top": 80,
+        "padding_bottom": 96
+      }
+    },
+    "gucci_craftsmanship": {
+      "type": "gucci-craftsmanship",
+      "settings": {
+        "color_theme": "dark",
+        "layout": "image_left",
+        "image_caption": "FIG. 01 — SIGNATURE VELOUR HARDWARE",
+        "eyebrow": "THE HOUSE CODES",
+        "heading": "FABRIC CRAFTSMANSHIP",
+        "quote": "Engineered with custom-milled heavyweight velour, crafted for timeless presence.",
+        "story_text": "<p>Every BILLYUNAYR piece begins with sensory weight. We source custom-milled velour and heavy fleece to create garments that feel as monumental as they look. Finished with custom metallic zips, reinforced tailoring, and hand-inspected details built to outlast seasons.</p>",
+        "pillar_1_title": "HEAVYWEIGHT VELOUR",
+        "pillar_1_desc": "Dense custom-milled texture offering unmatched warmth and sensory depth.",
+        "pillar_2_title": "BESPOKE HARDWARE",
+        "pillar_2_desc": "Solid polished metal zips and signature pulls crafted for lifetime durability.",
+        "pillar_3_title": "ARCHITECTURAL DRAPE",
+        "pillar_3_desc": "Structured drop-shoulder tailoring designed for bold, effortless presence.",
+        "button_label": "EXPLORE THE CAPSULE",
+        "button_link": "/collections/capsule-drop",
+        "padding_top": 96,
+        "padding_bottom": 96
+      }
+    },
+    "gucci_campaign": {
+      "type": "gucci-campaign-banner",
+      "settings": {
+        "banner_height": "large",
+        "overlay_opacity": 35,
+        "content_alignment": "center",
+        "eyebrow": "CAMPAIGN LOOKBOOK // DROP 01",
+        "heading": "THE WINTER RUNWAY",
+        "subheading": "An architectural study in custom-milled heavyweight velour, refined tailoring, and modern streetwear presence.",
+        "button_label_1": "EXPLORE LOOKBOOK",
+        "button_link_1": "/collections/capsule-drop",
+        "button_label_2": "SHOP THE DROP",
+        "button_link_2": "/collections/all",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "gucci_editorial_duo": {
+      "type": "gucci-editorial-duo",
+      "settings": {
+        "card_1_eyebrow": "SIGNATURE ACCESSORIES",
+        "card_1_title": "BAGS COLLECTION",
+        "card_1_btn": "DISCOVER BAGS",
+        "card_1_link": "/collections/bags",
+        "card_2_eyebrow": "ICONIC STREETWEAR",
+        "card_2_title": "HOODIES COLLECTION",
+        "card_2_btn": "EXPLORE HOODIES",
+        "card_2_link": "/collections/hoodies"
+      }
+    }
+  },
+  "order": [
+    "image_banner",
+    "gucci_category_spotlight",
+    "gucci_editorial_duo",
+    "gucci_featured_products",
+    "gucci_craftsmanship",
+    "gucci_campaign"
+  ]
+}
